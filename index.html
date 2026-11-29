@@ -432,9 +432,9 @@
               <div class="project-image is-diagram">
                 <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Thyroid ultrasound and multimodal robotics">
                   <img
-                    src="assets/thyroid-pipeline.png"
-                    alt="Language-guided thyroid ultrasound robot 4-stage zero-retraining VLM path-planning pipeline"
-                    data-caption="Language-guided thyroid ultrasound robot — 4-stage zero-retraining VLM path-planning pipeline with calibrated decision router, probe masking, 1-shot grid selection, and 3D depth normal gating."
+                    src="assets/thyroid-overview.png"
+                    alt="System overview comparing clinical thyroid ultrasound workflow (KSThR 2023) with our human-in-the-loop ultrasound agent"
+                    data-caption="Thyroid ultrasound & multimodal robotics — system overview contrasting clinical KSThR workflow with our human-in-the-loop Planner Agent, Execution Gate, 50 Hz hybrid force/position control, YOLO11l nodule detection, and VLM Report Agent."
                     loading="lazy">
                   <span class="zoom-badge" aria-hidden="true">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -451,11 +451,21 @@
                   type="button"
                   class="figure-tab is-active"
                   aria-pressed="true"
-                  data-src="assets/thyroid-pipeline.png"
-                  data-alt="Language-guided thyroid ultrasound robot 4-stage zero-retraining VLM path-planning pipeline"
-                  data-caption="Language-guided thyroid ultrasound robot — 4-stage zero-retraining VLM path-planning pipeline with calibrated decision router, probe masking, 1-shot grid selection, and 3D depth normal gating."
+                  data-src="assets/thyroid-overview.png"
+                  data-alt="System overview comparing clinical thyroid ultrasound workflow (KSThR 2023) with our human-in-the-loop ultrasound agent"
+                  data-caption="Thyroid ultrasound & multimodal robotics — system overview contrasting clinical KSThR workflow with our human-in-the-loop Planner Agent, Execution Gate, 50 Hz hybrid force/position control, YOLO11l nodule detection, and VLM Report Agent."
                   data-fit="diagram">
                   System Overview
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/thyroid-hitl-agent.png"
+                  data-alt="HITL-based Agent System showing pre-contact clinician approval loop, execution gate safety checks, robot tool call, and agent memory"
+                  data-caption="HITL-based Agent System — pre-contact clinician approval loop (Decline / Adjust / Approve), Execution Gate safety checks, force-capped robot execution, agent memory, and Report Agent."
+                  data-fit="diagram">
+                  HITL Agent System
                 </button>
                 <button
                   type="button"
@@ -466,16 +476,6 @@
                   data-caption="SNUH Robot Hub XAI clinical console — live FR5 robot wrist camera, thyroid ultrasound feed, VLM planner reasoning, and human-in-the-loop scan approval."
                   data-fit="diagram">
                   Agent Console UI
-                </button>
-                <button
-                  type="button"
-                  class="figure-tab"
-                  aria-pressed="false"
-                  data-src="assets/robot-phantom.png"
-                  data-alt="Physical thyroid ultrasound scanning setup using a neck phantom, robotic arm, and haptic controller"
-                  data-caption="Physical thyroid ultrasound scanning setup using a neck phantom, robotic arm, and haptic controller."
-                  data-fit="cover">
-                  Neck Phantom
                 </button>
               </div>
             </div>
