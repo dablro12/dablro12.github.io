@@ -3,47 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="의료 AI와 로봇 기술을 연구하는 최대현의 포트폴리오입니다.">
-  <meta name="theme-color" content="#f3f2eb">
-  <title>최대현 | Medical AI & Robotics</title>
+  <meta name="description" content="의료 현장의 문서와 영상 문제를 연구하는 최대현의 Medical AI 포트폴리오">
+  <meta name="theme-color" content="#f7f7f3">
+  <title>최대현 | Medical AI</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">본문으로 바로가기</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="최대현, 페이지 처음으로"><span class="brand-mark">d<span>.</span></span><span>DAEHYEON CHOE<br><small>MEDICAL AI & ROBOTICS</small></span></a>
-    <nav aria-label="주 메뉴"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+  <header class="header wrap">
+    <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">d.</span><span>최대현 <small>Medical AI</small></span></a>
+    <nav aria-label="주 메뉴"><a href="#work">프로젝트</a><a href="#about">소개</a><a href="https://github.com/dablro12">GitHub <span aria-hidden="true">↗</span></a></nav>
   </header>
-
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-top"><span>PORTFOLIO / 2026</span><span>SEOUL, SOUTH KOREA <span class="status-dot"></span></span></div>
-      <div class="hero-main">
-        <div class="hero-copy"><p class="eyebrow"><span class="cross">✳</span> MEDICAL AI RESEARCHER & ENGINEER</p><h1 id="hero-title">기술을 연구하고,<br><em>의료 현장에</em><br>연결합니다<span class="period">.</span></h1><p class="hero-description">의료 데이터를 이해하고 AI 모델부터 로봇 시스템까지.<br>현장의 문제를 실행 가능한 기술로 풀어가는 최대현입니다.</p><div class="hero-actions"><a class="button button-dark" href="#work">프로젝트 살펴보기 <span aria-hidden="true">↗</span></a><a class="text-link" href="#contact">연락하기 <span aria-hidden="true">↗</span></a></div></div>
-        <div class="hero-visual" aria-hidden="true"><div class="visual-label">RESEARCH AT THE INTERSECTION <span>01 — 03</span></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="visual-center"><span>AI</span><i>×</i><span>MEDICINE</span><i>×</i><span>ROBOTICS</span></div><div class="visual-index">D / C<br><span>EXPLORE<br>THE POSSIBLE</span></div><div class="visual-cross cross-a">+</div><div class="visual-cross cross-b">+</div></div>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span> MEDICAL AI PORTFOLIO <span class="year">2026</span></p>
+        <h1 id="hero-title">의료 현장의 문제를<br><span>AI로 풀어갑니다.</span></h1>
+        <p class="hero-description">의료 문서와 영상 속 문제를 정의하고, 데이터와 모델을 설계합니다. 연구 결과가 실제 업무에 닿을 수 있도록 고민하는 최대현입니다.</p>
+        <div class="hero-actions"><a class="button" href="#work">프로젝트 살펴보기 <span aria-hidden="true">↘</span></a><a class="subtle-link" href="#about">저에 대해 <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-foot"><span>LANGUAGE AI</span><span>MEDICAL IMAGING</span><span>AI SYSTEMS</span></div>
       </div>
-      <div class="hero-bottom"><span>SELECTED WORK & EXPERIENCE</span><a href="#work">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-art"><div class="hero-image"><img src="assets/document-pipeline.png" alt="보험사 서류 데이터를 수집하고 정제하는 연구 파이프라인 도식"></div><div class="image-caption"><span>SELECTED RESEARCH / 01</span><span>의료보험 서류 매칭 연구</span></div><div class="hero-note"><span>01 — 05</span><strong>Research<br>in practice.</strong><span>의료 문서부터<br>의료영상까지</span></div></div>
     </section>
 
-    <section class="intro section-shell" aria-label="연구 소개"><div class="section-label"><span>01 / APPROACH</span><span>THE BIG PICTURE</span></div><div class="intro-grid"><h2>의료 현장의 질문에서<br><em>연구를 시작합니다.</em></h2><div><p>초음파 영상, 로봇 제어, 언어모델과 임상 데이터를 다루며 연구를 실제 환경에 연결하는 일에 집중합니다.</p><p>문제를 정의하고 데이터를 설계하는 단계부터 모델 개발과 시스템 구현까지, 기술이 사용될 맥락을 함께 고민합니다.</p></div></div></section>
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <div class="section-top"><p class="section-index">01 / SELECTED WORK</p><div><h2 id="work-title">선택한 연구와 프로젝트</h2><p>문제를 발견하고, 해결 방법을 설계하고, 결과를 검증한 과정입니다.</p></div><span class="section-count">5 PROJECTS</span></div>
 
-    <section class="work section-shell" id="work" aria-labelledby="work-title"><div class="section-label"><span>02 / SELECTED WORK</span><span>RESEARCH & DEVELOPMENT</span></div><div class="section-heading"><div><p class="eyebrow">FROM QUESTION TO SYSTEM</p><h2 id="work-title">선택한 연구<span class="period">.</span></h2></div><p>의료 현장의 문제를 데이터와 모델,<br>그리고 작동하는 시스템으로 풀어갑니다.</p></div>
-      <article class="project featured"><div class="project-visual robot-visual"><img src="assets/robot-phantom.png" alt="목 팬텀에 초음파 프로브를 대고 있는 로봇 실험 환경" loading="lazy"><div class="project-visual-top"><span>MEDICAL ROBOTICS</span><span>01 / 04</span></div><div class="project-visual-bottom"><span>THYROID ULTRASOUND</span><span>↗</span></div></div><div class="project-content"><div class="project-number">PROJECT 01 <span> / </span> ROBOTICS</div><h3>갑상선 초음파<br>프로빙 로봇</h3><p class="project-lead">초음파 영상과 로봇 데이터를 연결해 자율 프로빙을 연구합니다.</p><p>산업용 로봇 기반 초음파 스캔을 위해 실시간 영상 분할, 텔레오퍼레이션과 멀티모달 데이터 파이프라인을 개발했습니다. 실제 환경과 시뮬레이션을 잇는 디지털 트윈도 구축했습니다.</p><div class="tags"><span>VLA</span><span>Ultrasound</span><span>Isaac Sim</span><span>LeRobot</span></div></div></article>
-      <div class="project-list">
-        <article class="project-row"><div class="row-index">02 <span> / </span> ROBOTICS</div><div><h3>수술로봇 시뮬레이션과<br>행동 데이터</h3><p>무릎 수술로봇 연구에서 시뮬레이션 환경과 텔레오퍼레이션 기반 데이터 수집을 수행하고 로봇 행동 정책을 연구합니다.</p><div class="tags"><span>Isaac Sim</span><span>Diffusion Policy</span><span>Teleoperation</span></div></div><div class="row-symbol" aria-hidden="true">↗</div></article>
-        <article class="project-row"><div class="row-index">03 <span> / </span> VISION AI</div><div><h3>초음파 영상의<br>데이터 품질 개선</h3><p>난소낭종 초음파 영상에서 민감정보 영역이 모델에 미치는 영향을 살펴보고, 영상 전처리와 분류 모델 개발을 진행했습니다.</p><div class="tags"><span>Medical Imaging</span><span>Computer Vision</span><span>Data Quality</span></div></div><div class="row-symbol" aria-hidden="true">↗</div></article>
-        <article class="project-row"><div class="row-index">04 <span> / </span> LANGUAGE AI</div><div><h3>병원 문서 업무를 위한<br>언어모델</h3><p>현업 부서와 요구사항을 협의하고 원내 환경을 위한 제증명서 매칭 RAG 기반 서비스를 개발해 도입을 제안했습니다.</p><div class="tags"><span>LLM</span><span>RAG</span><span>On-premise</span></div></div><div class="row-symbol" aria-hidden="true">↗</div></article>
-      </div><p class="work-note">* 프로젝트 설명은 연구 경험을 요약했으며, 환자 식별 정보는 제외했습니다.</p>
+      <article class="project project-featured" id="document-matching">
+        <div class="project-media"><img src="assets/document-matching.png" alt="보험 서류명 데이터 증강과 BERT 다중 분류 기반 매칭 모델 도식" loading="lazy"><div class="media-caption"><span>의료보험 서류명 표준화 연구 도식</span><span>01 / 05</span></div></div>
+        <div class="project-info"><p class="project-meta"><span>01</span> LANGUAGE AI · 2025</p><h3>보험 서류의 서로 다른 이름을<br>병원 표준 서식으로 연결하다</h3><p class="project-summary">보험사마다 다른 서류명을 병원 발급 서식과 대조하는 수작업을 줄이기 위한 연구입니다.</p><dl class="facts"><div><dt>담당</dt><dd>BERT 기반 서류 매칭 모델과 LLM 안내 서비스 개발</dd></div><div><dt>접근</dt><dd>보험사 서류 데이터를 수집하고, 용어를 정제한 뒤 병원 표준 서식에 대응하는 분류 모델을 구성했습니다.</dd></div><div><dt>결과</dt><dd>병원 제증명 매칭 시스템 도입을 제안했으며, 대한의료정보학회에서 우수포스터상을 받았습니다.</dd></div></dl><div class="tags"><span>KM-BERT</span><span>LLM</span><span>문서 매칭</span></div></div>
+      </article>
+
+      <article class="project project-reverse" id="ocr-agent">
+        <div class="project-media agent-visual" role="img" aria-label="의료문서 추출 결과를 검증하고 오류가 있을 때 선택적으로 보정하는 과정"><span class="agent-label">CLINICAL DOCUMENT AI</span><div class="agent-flow"><div><small>01</small><strong>문서 추출</strong><span>스캔 표 → 구조화</span></div><i aria-hidden="true">→</i><div><small>02</small><strong>결과 검증</strong><span>스키마 일치도 확인</span></div><i aria-hidden="true">→</i><div><small>03</small><strong>선택적 보정</strong><span>오류가 있는 부분 수정</span></div></div><div class="media-caption"><span>검증 기반 자가 보정 흐름</span><span>02 / 05</span></div></div>
+        <div class="project-info"><p class="project-meta"><span>02</span> AGENTIC AI · 2026</p><h3>의료문서 추출 결과를<br>검증하고 필요한 곳만 수정하다</h3><p class="project-summary">스캔 의료문서의 표를 재추출할 때 정상 결과까지 손상되는 문제에 주목했습니다.</p><dl class="facts"><div><dt>담당</dt><dd>검증 도구와 자가 보정 에이전트 파이프라인 설계</dd></div><div><dt>접근</dt><dd>추출 결과와 표 스키마를 비교하고, 검증 피드백을 바탕으로 오류가 의심되는 부분만 보정하도록 구성했습니다.</dd></div><div><dt>결과</dt><dd>스캔 의료문서 159개를 대상으로 평가해, 기존 고정 재시도 대비 재시도로 인한 품질 저하를 줄였습니다.</dd></div></dl><div class="tags"><span>VLM</span><span>Verification</span><span>Self-Correction</span></div></div>
+      </article>
+
+      <article class="project" id="hand-tracking">
+        <div class="project-media"><img src="assets/surgical-tracking.png" alt="응급 처치 모형을 대상으로 손 위치를 추적한 연구 화면" loading="lazy"><div class="media-caption"><span>1인칭 영상 기반 손 추적 연구</span><span>03 / 05</span></div></div>
+        <div class="project-info"><p class="project-meta"><span>03</span> MEDICAL VISION · 2025</p><h3>가려지고 빠르게 움직이는<br>손을 영상에서 추적하다</h3><p class="project-summary">응급상황 영상에서 손 가림과 부정확한 라벨로 추적 오류가 누적되는 문제를 다뤘습니다.</p><dl class="facts"><div><dt>담당</dt><dd>1인칭 손 추적 프레임워크의 알고리즘 설계</dd></div><div><dt>접근</dt><dd>MedSAM 검출 모델과 Deep SORT 추적기에 결합할 Box Trimmer를 제안해 검출 오류가 추적 단계로 전파되는 문제를 완화했습니다.</dd></div><div><dt>결과</dt><dd>MICCAI 2025 Thompson Challenge에서 1위를 수상했습니다.</dd></div></dl><div class="tags"><span>Medical Vision</span><span>MedSAM</span><span>Deep SORT</span></div></div>
+      </article>
+
+      <article class="project project-reverse" id="ovarian-ultrasound">
+        <div class="project-media agent-visual" role="img" aria-label="초음파 영상의 마커 영역을 표시하고 복원한 뒤 분류 모델을 평가하는 연구 과정"><span class="agent-label">MEDICAL IMAGE PROCESSING</span><div class="agent-flow"><div><small>01</small><strong>영역 표시</strong><span>정보·마커 식별</span></div><i aria-hidden="true">→</i><div><small>02</small><strong>영상 복원</strong><span>GAN 인페인팅</span></div><i aria-hidden="true">→</i><div><small>03</small><strong>분류 평가</strong><span>복원 영상 활용</span></div></div><div class="media-caption"><span>초음파 영상 복원 연구 흐름</span><span>04 / 05</span></div></div>
+        <div class="project-info"><p class="project-meta"><span>04</span> MEDICAL IMAGING · 2024</p><h3>초음파 영상 속 마커를 복원해<br>분류 모델의 편향을 줄이다</h3><p class="project-summary">영상에 표시된 환자 정보와 마커가 난소 낭종 분류에 영향을 줄 수 있다는 문제를 다뤘습니다.</p><dl class="facts"><div><dt>담당</dt><dd>실무책임자로 데이터 전처리부터 모델 개발까지 수행</dd></div><div><dt>접근</dt><dd>민감정보 영역을 직접 라벨링하고 GAN 기반 인페인팅 모델 OCI-GAN과 데이터 증강 파이프라인을 구축했습니다.</dd></div><div><dt>결과</dt><dd>2024 대한의료정보학회 춘계학술대회에서 우수논문상을 받았습니다.</dd></div></dl><div class="tags"><span>Ultrasound</span><span>OCI-GAN</span><span>Inpainting</span></div></div>
+      </article>
+
+      <article class="project" id="ultrasound">
+        <div class="project-media"><img src="assets/robot-phantom.png" alt="갑상선 모형에 초음파 프로브를 대고 있는 로봇 실험 환경" loading="lazy"><div class="media-caption"><span>갑상선 모형 기반 초음파 연구 환경</span><span>05 / 05</span></div></div>
+        <div class="project-info"><p class="project-meta"><span>05</span> ULTRASOUND AI · 2025—2026</p><h3>초음파 영상과 로봇 데이터를<br>연결하는 연구</h3><p class="project-summary">갑상선 초음파 스캔을 위한 영상 인식과 로봇 시스템을 연구했습니다.</p><dl class="facts"><div><dt>담당</dt><dd>초음파 영상과 로봇 데이터 수집·학습 환경 개발</dd></div><div><dt>접근</dt><dd>원격 조작 장치와 갑상선 모형을 활용한 실험 환경을 구축하고, 초음파 영상과 로봇 데이터를 연결했습니다.</dd></div><div><dt>목표</dt><dd>실제 환경과 시뮬레이션을 함께 활용해 초음파 스캔 모델의 학습 가능성을 탐색했습니다.</dd></div></dl><div class="tags"><span>Ultrasound</span><span>Vision AI</span><span>Robotics</span></div></div>
+      </article>
     </section>
 
-    <section class="about section-shell" id="about" aria-labelledby="about-title"><div class="section-label"><span>03 / ABOUT</span><span>THE PERSON BEHIND THE WORK</span></div><div class="about-grid"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">연구와 구현을<br><em>함께 생각합니다.</em></h2><p class="about-lead">안녕하세요, 최대현입니다.</p><p>서울대학교 의료정보학 협동과정에서 공부하며 서울대학교병원 의료공간컴퓨팅연구실에서 의료 AI와 로봇을 연구하고 있습니다. 바이오메디컬공학을 바탕으로 의료영상부터 로봇 시뮬레이션, 언어모델까지 폭넓게 경험했습니다.</p><a class="text-link" href="https://github.com/dablro12" target="_blank" rel="noopener noreferrer">GitHub 방문하기 <span aria-hidden="true">↗</span></a></div><div class="about-details"><div class="detail-block"><h3>EXPERIENCE <span>↘</span></h3><div class="detail-item"><strong>서울대학교병원</strong><span>Medical Spatial Computing Lab<br>AI 연구원 · 2023.12 —</span></div><div class="detail-item"><strong>한국외국어대학교</strong><span>Augmented Intelligence Medical Imaging Lab<br>학생 인턴연구원 · 2022.12 — 2023.12</span></div></div><div class="detail-block"><h3>EDUCATION <span>↘</span></h3><div class="detail-item"><strong>서울대학교</strong><span>의료정보학 협동과정 · 2025 —</span></div><div class="detail-item"><strong>한국외국어대학교</strong><span>바이오메디컬공학 · 학사</span></div></div><div class="detail-block"><h3>TOOLBOX <span>↘</span></h3><p>Python · PyTorch · ROS · Isaac Sim · Unity · Linux · LLM · Computer Vision</p></div></div></div></section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="contact-inner"><div class="section-label"><span>04 / GET IN TOUCH</span><span>LET'S CONNECT</span></div><div class="contact-grid"><div><p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p><h2 id="contact-title">함께 풀어갈<br><em>문제가 있다면.</em></h2></div><div class="contact-action"><p>의료 AI, 로봇, 그리고 새로운 협업에 대한 이야기를 기다립니다.</p><a href="mailto:dablro12@snu.ac.kr">dablro12@snu.ac.kr <span aria-hidden="true">↗</span></a></div></div><footer><span>© 2026 DAEHYEON CHOE</span><span>MADE FOR MEANINGFUL WORK</span><a href="#top">BACK TO TOP ↑</a></footer></div></section>
+    <section class="about" id="about" aria-labelledby="about-title"><div class="wrap about-layout"><div><p class="section-index">02 / ABOUT</p><div class="profile"><img src="assets/profile.png" alt="최대현 프로필 사진" loading="lazy"><div><strong>최대현</strong><span>Medical AI Researcher</span></div></div><h2 id="about-title">의료 데이터를 이해하고<br>작동하는 AI를 만듭니다.</h2><p class="about-intro">서울대학교 의료정보학 협동과정에서 공부하며 서울대학교병원 의료공간컴퓨팅연구실에서 의료 AI를 연구하고 있습니다. 의료 문서의 언어부터 영상 데이터까지 다양한 문제를 모델과 시스템으로 풀어왔습니다.</p><a class="email-link" href="mailto:dablro12@snu.ac.kr">dablro12@snu.ac.kr</a><a class="button button-light" href="https://github.com/dablro12">GitHub 방문하기 <span aria-hidden="true">↗</span></a></div><div class="about-details"><div><span>EXPERIENCE</span><p><strong>서울대학교병원</strong><br>Medical Spatial Computing Lab · AI 연구원</p><p><strong>한국외국어대학교</strong><br>Augmented Intelligence Medical Imaging Lab · 학생 인턴연구원</p></div><div><span>EDUCATION</span><p><strong>서울대학교</strong><br>의료정보학 협동과정</p><p><strong>한국외국어대학교</strong><br>바이오메디컬공학 학사</p></div><div><span>FOCUS</span><p>의료 문서 AI · 언어모델 · 의료영상 분석 · 에이전트 평가</p></div></div></div></section>
   </main>
+  <footer class="footer wrap"><span>© 2026 최대현 · Medical AI</span><a href="mailto:dablro12@snu.ac.kr">dablro12@snu.ac.kr</a><a href="#top">맨 위로 ↑</a></footer>
 </body>
 </html>
