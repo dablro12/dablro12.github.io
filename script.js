@@ -73,13 +73,9 @@
     );
   }
 
-  // 3. Research category filter pills & orphan grid cell balancing
+  // 3. Research category filter pills
   const filterButtons = Array.from(document.querySelectorAll('.filter-pill[data-filter]'));
   const projectCards = Array.from(document.querySelectorAll('#project-grid .project'));
-
-  function updateGridBalance() {
-    projectCards.forEach((card) => card.classList.remove('project-wide'));
-  }
 
   if (filterButtons.length > 0 && projectCards.length > 0) {
     // Sync filter pill counts directly from cards in DOM
@@ -93,8 +89,6 @@
           : projectCards.filter((card) => card.dataset.category === filter).length;
       countEl.textContent = String(count);
     });
-
-    updateGridBalance();
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -110,8 +104,6 @@
           const matches = selected === 'all' || card.dataset.category === selected;
           card.hidden = !matches;
         });
-
-        updateGridBalance();
       });
     });
   }
