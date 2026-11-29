@@ -156,26 +156,26 @@
             All <span class="filter-count">8</span>
           </button>
           <button type="button" class="filter-pill" data-filter="nlp" aria-pressed="false">
-            Clinical NLP &amp; OCR <span class="filter-count">3</span>
+            Clinical NLP &amp; OCR <span class="filter-count">2</span>
           </button>
           <button type="button" class="filter-pill" data-filter="imaging" aria-pressed="false">
             Medical Imaging <span class="filter-count">2</span>
           </button>
           <button type="button" class="filter-pill" data-filter="vision" aria-pressed="false">
-            Vision &amp; Robotics <span class="filter-count">3</span>
+            Vision &amp; Robotics <span class="filter-count">4</span>
           </button>
         </div>
 
         <div class="project-grid" id="project-grid">
-          <!-- 1. Featured: Standardizing medical document names -->
+          <!-- 1. Featured: Medical document standardization & on-premises RAG chatbot -->
           <article class="project featured" data-category="nlp">
             <div class="project-media">
               <div class="project-image is-diagram">
-                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Standardizing medical document names">
+                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Medical document standardization and on-premises RAG chatbot">
                   <img
                     src="assets/document-matching.png"
-                    alt="BERT-based multi-class matching pipeline and evaluation for standardizing hospital insurance document names"
-                    data-caption="Standardizing medical document names — BERT-based multi-class matching architecture and model evaluation (KOSMI 2025)."
+                    alt="LLM data augmentation and BERT multi-class matching pipeline for standardizing hospital insurance document names"
+                    data-caption="Medical document standardization — LLM data augmentation and BERT multi-class matching pipeline (KOSMI 2025)."
                     loading="lazy">
                   <span class="zoom-badge" aria-hidden="true">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -187,37 +187,38 @@
                   </span>
                 </button>
               </div>
-              <div class="figure-switcher" role="group" aria-label="Figures for Standardizing medical document names">
+              <div class="figure-switcher" role="group" aria-label="Figures for Medical document standardization and on-premises RAG chatbot">
                 <button
                   type="button"
                   class="figure-tab is-active"
                   aria-pressed="true"
                   data-src="assets/document-matching.png"
-                  data-alt="BERT-based multi-class matching pipeline and evaluation for standardizing hospital insurance document names"
-                  data-caption="Standardizing medical document names — BERT-based multi-class matching architecture and model evaluation (KOSMI 2025)."
-                  data-fit="contain">
-                  BERT Matching
+                  data-alt="LLM data augmentation and BERT multi-class matching pipeline for standardizing hospital insurance document names"
+                  data-caption="Medical document standardization — LLM data augmentation and BERT multi-class matching pipeline (KOSMI 2025)."
+                  data-fit="diagram">
+                  System Architecture
                 </button>
                 <button
                   type="button"
                   class="figure-tab"
                   aria-pressed="false"
-                  data-src="assets/document-pipeline.png"
-                  data-alt="Automated LLM-assisted document collection and data augmentation pipeline using ScrappingAnt and Gemini"
-                  data-caption="Standardizing medical document names — Automated LLM-assisted document collection and data augmentation pipeline (ScrappingAnt + Gemini)."
-                  data-fit="contain">
-                  LLM Data Pipeline
+                  data-src="assets/rag-chatbot.png"
+                  data-alt="SNUH medical certificate KakaoTalk chatbot demo interface backed by Llama 3.1 RAG"
+                  data-caption="On-premises hospital document matching — SNUH medical certificate KakaoTalk chatbot demo interface backed by Llama 3.1 RAG."
+                  data-fit="diagram">
+                  Chatbot Demo UI
                 </button>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-meta">Clinical NLP &amp; OCR &middot; Mar&ndash;Jun 2025</p>
-              <h3>Standardizing medical document names</h3>
-              <p>Built an automated LLM-assisted document collection pipeline (ScrappingAnt + Gemini) and a BERT-based multi-class matching model (Kr-BERT / Ko-BERT / Km-BERT) with LLM data augmentation to map heterogeneous insurance document names to standardized hospital categories, paired with an LLM-supported staff information service.</p>
+              <p class="project-meta">Clinical NLP &amp; OCR &middot; Dec 2023&ndash;Jun 2025</p>
+              <h3>Medical document standardization &amp; on-premises RAG chatbot</h3>
+              <p>Built an automated LLM-assisted document collection pipeline and a BERT-based multi-class matching model (Kr-BERT / Ko-BERT / Km-BERT) with LLM data augmentation to map heterogeneous insurance document names to standardized hospital categories, paired with an air-gapped on-premises Llama 3.1 RAG chatbot shaped by interviews with hospital staff.</p>
               <ul class="method-tags" aria-label="Methods used">
-                <li>Kr-BERT / Ko-BERT / Km-BERT</li>
+                <li>Kr-BERT / Km-BERT</li>
+                <li>Llama 3.1 RAG</li>
                 <li>LLM Augmentation</li>
-                <li>Document Matching</li>
+                <li>On-Premises Deployment</li>
               </ul>
               <div class="project-footer">
                 <p class="project-outcome">First-author Best Poster Award &middot; KOSMI 2025</p>
@@ -424,12 +425,12 @@
           <!-- 5. Thyroid ultrasound & multimodal robotics -->
           <article class="project" data-category="vision">
             <div class="project-media">
-              <div class="project-image">
+              <div class="project-image is-diagram">
                 <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Thyroid ultrasound and multimodal robotics">
                   <img
-                    src="assets/robot-phantom.png"
-                    alt="Thyroid ultrasound robotic scanning setup using a neck phantom and synchronized sensors"
-                    data-caption="Thyroid ultrasound &amp; multimodal robotics — Physical neck phantom scanning setup with synchronized ultrasound, wrist camera, and robot joint streams."
+                    src="assets/thyroid-pipeline.png"
+                    alt="Language-guided thyroid ultrasound robot 4-stage zero-retraining VLM path-planning pipeline"
+                    data-caption="Language-guided thyroid ultrasound robot — 4-stage zero-retraining VLM path-planning pipeline with calibrated decision router, probe masking, 1-shot grid selection, and 3D depth normal gating."
                     loading="lazy">
                   <span class="zoom-badge" aria-hidden="true">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -446,35 +447,45 @@
                   type="button"
                   class="figure-tab is-active"
                   aria-pressed="true"
-                  data-src="assets/robot-phantom.png"
-                  data-alt="Thyroid ultrasound robotic scanning setup using a neck phantom and synchronized sensors"
-                  data-caption="Thyroid ultrasound &amp; multimodal robotics — Physical neck phantom scanning setup with synchronized ultrasound, wrist camera, and robot joint streams."
-                  data-fit="cover">
-                  Neck Phantom Setup
+                  data-src="assets/thyroid-pipeline.png"
+                  data-alt="Language-guided thyroid ultrasound robot 4-stage zero-retraining VLM path-planning pipeline"
+                  data-caption="Language-guided thyroid ultrasound robot — 4-stage zero-retraining VLM path-planning pipeline with calibrated decision router, probe masking, 1-shot grid selection, and 3D depth normal gating."
+                  data-fit="diagram">
+                  System Overview
                 </button>
                 <button
                   type="button"
                   class="figure-tab"
                   aria-pressed="false"
-                  data-src="assets/robot-simulation.png"
-                  data-alt="NVIDIA Isaac Sim robotic ultrasound simulation environment"
-                  data-caption="Thyroid ultrasound &amp; multimodal robotics — NVIDIA Isaac Sim digital twin environment for robotic ultrasound."
+                  data-src="assets/thyroid-agent-ui.png"
+                  data-alt="SNUH Robot Hub XAI clinical console with live FR5 robot wrist camera, thyroid ultrasound feed, and VLM planner reasoning"
+                  data-caption="SNUH Robot Hub XAI clinical console — live FR5 robot wrist camera, thyroid ultrasound feed, VLM planner reasoning, and human-in-the-loop scan approval."
+                  data-fit="diagram">
+                  Agent Console UI
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/robot-phantom.png"
+                  data-alt="Physical thyroid ultrasound scanning setup using a neck phantom, robotic arm, and haptic controller"
+                  data-caption="Physical thyroid ultrasound scanning setup using a neck phantom, robotic arm, and haptic controller."
                   data-fit="cover">
-                  Isaac Sim
+                  Neck Phantom
                 </button>
               </div>
             </div>
             <div class="project-body">
               <p class="project-meta">Vision &amp; Robotics &middot; Aug 2025&ndash;Aug 2026</p>
               <h3>Thyroid ultrasound &amp; multimodal robotics</h3>
-              <p>Developed a ResUNet-based thyroid lobe segmentation model alongside a synchronized multimodal data acquisition pipeline integrating ultrasound imagery, wrist camera streams, robot joint states, and Isaac Sim environments.</p>
+              <p>Developed a ResUNet-based thyroid lobe segmentation model alongside a synchronized multimodal data acquisition pipeline integrating ultrasound imagery, wrist camera streams, robot joint states, and language-guided VLM path planning.</p>
               <ul class="method-tags" aria-label="Methods used">
                 <li>ResUNet</li>
                 <li>Multimodal Data</li>
-                <li>NVIDIA Isaac Sim</li>
+                <li>VLM Path Planning</li>
               </ul>
               <div class="project-footer">
-                <p class="project-outcome">Multimodal ultrasound &amp; simulation pipeline</p>
+                <p class="project-outcome">Multimodal ultrasound &amp; robotic scanning pipeline</p>
               </div>
             </div>
           </article>
@@ -514,15 +525,15 @@
             </div>
           </article>
 
-          <!-- 7. On-premises hospital document matching -->
-          <article class="project" data-category="nlp">
+          <!-- 7. TKA surgical robotics digital twin & VLM auto-labeling -->
+          <article class="project" data-category="vision">
             <div class="project-media">
-              <div class="project-image is-diagram">
-                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: On-premises hospital document matching">
+              <div class="project-image">
+                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: TKA surgical robotics digital twin and VLM auto-labeling">
                   <img
-                    src="assets/rag-chatbot.png"
-                    alt="SNUH medical certificate KakaoTalk chatbot guidance interface backed by an on-premises Llama 3.1 RAG service"
-                    data-caption="On-premises hospital document matching — SNUH medical certificate KakaoTalk chatbot guidance interface backed by an on-premises Llama 3.1 RAG service."
+                    src="assets/tka-simulator.png"
+                    alt="CT-derived knee bone-resection digital twin with real-time 1 kHz Touch X haptic teleoperation"
+                    data-caption="TKA surgical simulator — CT-derived knee bone-resection digital twin with real-time 1 kHz Touch X haptic teleoperation."
                     loading="lazy">
                   <span class="zoom-badge" aria-hidden="true">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -534,18 +545,41 @@
                   </span>
                 </button>
               </div>
+              <div class="figure-switcher" role="group" aria-label="Figures for TKA surgical robotics digital twin and VLM auto-labeling">
+                <button
+                  type="button"
+                  class="figure-tab is-active"
+                  aria-pressed="true"
+                  data-src="assets/tka-simulator.png"
+                  data-alt="CT-derived knee bone-resection digital twin with real-time 1 kHz Touch X haptic teleoperation"
+                  data-caption="TKA surgical simulator — CT-derived knee bone-resection digital twin with real-time 1 kHz Touch X haptic teleoperation."
+                  data-fit="cover">
+                  Digital-Twin Simulator
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/tka-multimodal.png"
+                  data-alt="Synchronized synthetic wrist-camera streams including RGB, depth, semantic segmentation, surface normal, optical flow, and kinematic reprojection"
+                  data-caption="Synchronized synthetic wrist-camera streams — RGB, depth, semantic segmentation, surface normal, optical flow, and kinematic reprojection."
+                  data-fit="diagram">
+                  Multimodal Outputs
+                </button>
+              </div>
             </div>
             <div class="project-body">
-              <p class="project-meta">Clinical NLP &amp; OCR &middot; Dec 2023&ndash;Jan 2025</p>
-              <h3>On-premises hospital document matching</h3>
-              <p>Built a retrieval-augmented document matching service powered by Llama 3.1 for air-gapped on-premises hospital deployment, shaped directly by requirements interviews with hospital administrative staff.</p>
+              <p class="project-meta">Vision &amp; Robotics &middot; Jun&ndash;Dec 2026</p>
+              <h3>TKA surgical robotics digital twin &amp; VLM auto-labeling</h3>
+              <p>Built a CT-based patient knee digital-twin simulator in Isaac Sim with 0.5 mm voxel SDF bone-cutting physics (&lt;5 ms/step) and 1 kHz haptic teleoperation, a 30 Hz synchronized ROS2 multi-modal data pipeline, and a Qwen3-VL-8B LoRA auto-labeling model achieving 84.4% phase&ndash;step&ndash;action accuracy on synthetic TKA osteotomy episodes.</p>
               <ul class="method-tags" aria-label="Methods used">
-                <li>RAG</li>
-                <li>Llama 3.1</li>
-                <li>On-Premises Deployment</li>
+                <li>Digital Twin</li>
+                <li>ROS2 Multimodal</li>
+                <li>Qwen3-VL LoRA</li>
+                <li>Surgical Robotics</li>
               </ul>
               <div class="project-footer">
-                <p class="project-outcome">On-premises RAG for hospital workflows</p>
+                <p class="project-outcome">Korean Patent Filed (10-2026-0221906) &middot; 120% Year-1 Target</p>
               </div>
             </div>
           </article>
@@ -556,9 +590,9 @@
               <div class="project-image is-diagram">
                 <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Coronary angiography segmentation">
                   <img
-                    src="assets/coronary-angiography.svg"
-                    alt="Method overview schematic for minor epicardial artery segmentation in X-ray coronary angiography (Scientific Reports, 2026)"
-                    data-caption="Coronary angiography segmentation — method overview schematic illustrating refined minor epicardial artery annotation and specialized vessel augmentation (Scientific Reports, 2026)."
+                    src="assets/cagsam-pipeline.png"
+                    alt="CAGSAM retinal vessel mask copy-paste augmentation and SAM-Med2D fine-tuning pipeline for minor epicardial coronary arteries"
+                    data-caption="CAGSAM — retinal vessel mask copy-paste augmentation and SAM-Med2D fine-tuning pipeline for minor epicardial coronary arteries (Scientific Reports, 2026)."
                     loading="lazy">
                   <span class="zoom-badge" aria-hidden="true">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -568,6 +602,28 @@
                     </svg>
                     Zoom
                   </span>
+                </button>
+              </div>
+              <div class="figure-switcher" role="group" aria-label="Figures for Coronary angiography segmentation">
+                <button
+                  type="button"
+                  class="figure-tab is-active"
+                  aria-pressed="true"
+                  data-src="assets/cagsam-pipeline.png"
+                  data-alt="CAGSAM retinal vessel mask copy-paste augmentation and SAM-Med2D fine-tuning pipeline for minor epicardial coronary arteries"
+                  data-caption="CAGSAM — retinal vessel mask copy-paste augmentation and SAM-Med2D fine-tuning pipeline for minor epicardial coronary arteries (Scientific Reports, 2026)."
+                  data-fit="diagram">
+                  CAGSAM Pipeline
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/cagsam-results.png"
+                  data-alt="CAGSAM qualitative semantic segmentation comparison against U-Net, U-Net++, DeepSA, and SAM-Med2D on X-ray coronary angiography"
+                  data-caption="CAGSAM — qualitative semantic segmentation comparison against U-Net, U-Net++, DeepSA, and SAM-Med2D on X-ray coronary angiography."
+                  data-fit="diagram">
+                  Segmentation Results
                 </button>
               </div>
             </div>
@@ -858,6 +914,9 @@
             <div>
               <strong>Grand Prize (President of HUFS Award)</strong>
               <p>18th Better World Idea Workshop, Hankuk University of Foreign Studies &middot; Multilingual medical LLM voice agent for emergency first-aid guidance.</p>
+              <div class="cert-actions">
+                <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/award-hufs-2025.png" data-lightbox-caption="Grand Prize (President of HUFS Award) Certificate — 18th Better World Idea Workshop, Hankuk University of Foreign Studies (Jan 2025).">View Certificate</button>
+              </div>
             </div>
           </div>
           <div class="timeline-row">
@@ -865,12 +924,15 @@
             <div>
               <strong>President&rsquo;s Award, Korea Health Industry Development Institute (KHIDI)</strong>
               <p>
-                Ministry of Health and Welfare Medical AI Idea Competition &middot; <em>&ldquo;Generative AI-based motion analysis diary system for monitoring post-medication side effects in Parkinson&rsquo;s disease patients.&rdquo;</em> Prize funds donated to the SNUH Institute of Convergence Medicine. &middot;
+                Ministry of Health and Welfare Medical AI Idea Competition &middot; <em>&ldquo;Generative AI-based motion analysis diary system for monitoring post-medication side effects in Parkinson&rsquo;s disease patients.&rdquo;</em> Prize funds donated to the SNUH Institute of Convergence Medicine.
+              </p>
+              <div class="cert-actions">
                 <a class="external-inline" href="https://www.snuh.org/vom/47/sub15.html" target="_blank" rel="noopener noreferrer">
                   SNUH Webzine VOM Interview
                   <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
-              </p>
+                <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/award-khidi-2024.png" data-lightbox-caption="President's Award Certificate — Korea Health Industry Development Institute (KHIDI), Ministry of Health and Welfare Medical AI Idea Competition (Dec 2024).">View Certificate</button>
+              </div>
             </div>
           </div>
           <div class="timeline-row">
@@ -1018,6 +1080,9 @@
               <span class="cert-date">Jul 2026</span>
             </div>
             <p class="cert-issuer">National Technical Qualification &middot; Korea Data Agency</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/cert-bigdata-2026.png" data-lightbox-caption="Engineer Big Data Analysis — National Technical Qualification, Korea Data Agency (Jul 2026).">View Certificate</button>
+            </div>
           </div>
           <div class="cert-item">
             <div class="cert-top">
@@ -1032,6 +1097,9 @@
               <span class="cert-date">Mar 2026</span>
             </div>
             <p class="cert-issuer">Korea Data Agency</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/cert-sqld-2026.png" data-lightbox-caption="SQL Developer (SQLD) Certificate — Korea Data Agency (Mar 2026).">View Certificate</button>
+            </div>
           </div>
           <div class="cert-item">
             <div class="cert-top">
@@ -1039,6 +1107,9 @@
               <span class="cert-date">Mar 2026</span>
             </div>
             <p class="cert-issuer">Korea Data Agency</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/cert-adsp-2026.png" data-lightbox-caption="Advanced Data Analytics Semi-Professional (ADsP) Certificate — Korea Data Agency (Mar 2026).">View Certificate</button>
+            </div>
           </div>
           <div class="cert-item">
             <div class="cert-top">
@@ -1046,6 +1117,9 @@
               <span class="cert-date">Feb 2026</span>
             </div>
             <p class="cert-issuer">KT / Korea Economic Daily</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/cert-aice-2026.png" data-lightbox-caption="AI Certificate for Everyone Associate (AICE Associate) — KT / Korea Economic Daily (Feb 2026).">View Certificate</button>
+            </div>
           </div>
           <div class="cert-item">
             <div class="cert-top">
@@ -1053,6 +1127,9 @@
               <span class="cert-date">2026</span>
             </div>
             <p class="cert-issuer">Hugging Face Agents Course</p>
+            <div class="cert-actions">
+              <button type="button" class="cert-view-btn" data-lightbox-src="assets/awards/cert-hf-agents-2025.png" data-lightbox-caption="Foundations of Agents Certificate — Hugging Face Agents Course.">View Certificate</button>
+            </div>
           </div>
           <div class="cert-item cert-wide">
             <div class="cert-top">
