@@ -1,16 +1,15 @@
-# 최대현 Medical AI 포트폴리오
+# Daehyeon Choe | Medical AI
 
-이 사이트는 GitHub Pages에서 제공하는 정적 HTML 사이트입니다. 별도의 빌드 도구나 패키지 설치가 필요하지 않습니다.
+A static academic portfolio published with GitHub Pages. No build tool or package installation is required.
 
-## 내용 수정
+## Updating the site
 
-- 소개, 연구, 논문·발표, 이력은 `index.html`에서 해당 섹션의 제목을 검색해 수정합니다.
-- 논문은 `논문` 소제목 아래에, 학회 발표와 수상은 `학회 발표 및 수상` 아래에 기재합니다. 제목, 저자, 학회와 날짜 등은 근거 자료를 확인한 뒤 업데이트합니다.
-- 프로필 사진은 `assets/profile.png`입니다. 이미지를 변경할 때는 같은 경로에 파일을 교체하거나 `index.html`의 `profile-photo` 이미지 경로를 수정합니다.
-- 글꼴, 색상, 여백 및 모바일 레이아웃은 `style.css`에서 수정합니다.
+- Edit `index.html` for the profile, research, publications, presentations, awards, experience, education, and technical skills. Verify names, dates, authorship, and claims against source materials before publishing.
+- The profile photograph is `assets/profile.png`. Replace the file or update the image path in `index.html`.
+- Edit `style.css` for typography, colors, spacing, and responsive layouts.
+- Preview `index.html` in a browser, then commit and push changes to the publishing branch. Check **Settings > Pages** and **Actions** in the GitHub repository for deployment status.
+- Do not publish confidential research details or images without checking their permitted public scope.
 
-수정 후 브라우저에서 `index.html`을 열어 내용을 확인하고, 게시 브랜치의 루트에 변경 사항을 푸시합니다. GitHub 저장소의 **Settings → Pages**와 **Actions**에서 게시 설정 및 배포 결과를 확인할 수 있습니다. 게시 반영에는 시간이 걸릴 수 있습니다.
+## Design reference
 
-## 디자인 참고
-
-좌측 프로필, 상단 내비게이션, 본문 중심의 학술 홈페이지 구성은 [Academic Pages 데모](https://academicpages.github.io/)를 참고했습니다. 이 사이트는 독립적인 정적 HTML과 CSS로 작성했습니다.
+The profile sidebar, navigation, and content-first academic layout draw inspiration from [Academic Pages](https://academicpages.github.io/). This site is independently written in static HTML and CSS.
