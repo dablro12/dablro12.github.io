@@ -3,99 +3,878 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Daehyeon Choe is a medical AI researcher working on medical imaging and language technologies.">
+  <meta name="description" content="Daehyeon Choe is a Medical AI Researcher at Seoul National University and Seoul National University Hospital working on medical imaging, clinical NLP, vision-language models, and trustworthy healthcare AI.">
+  <meta name="author" content="Daehyeon Choe">
+  <meta property="og:title" content="Daehyeon Choe | Medical AI Researcher">
+  <meta property="og:description" content="M.S. student at Seoul National University &amp; AI Researcher at SNUH, working on medical imaging, clinical language models, and trustworthy healthcare AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dablro12.github.io/">
+  <meta property="og:image" content="https://dablro12.github.io/assets/profile.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Daehyeon Choe | Medical AI Researcher">
+  <meta name="twitter:description" content="M.S. student at Seoul National University &amp; AI Researcher at SNUH, working on medical imaging, clinical language models, and trustworthy healthcare AI.">
+  <meta name="twitter:image" content="https://dablro12.github.io/assets/profile.png">
   <title>Daehyeon Choe | Medical AI Researcher</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="site-title" href="#top">Daehyeon Choe</a>
+      <a class="site-title" href="#top">
+        Daehyeon Choe
+        <span>Medical AI Researcher</span>
+      </a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a>
+        <a href="#about" class="is-active" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#opensource">Open Source</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
       </nav>
     </div>
   </header>
+
   <div class="page-shell">
     <aside class="sidebar" aria-label="Researcher profile">
-      <img class="profile-photo" src="assets/profile.png" alt="Portrait of Daehyeon Choe" width="180" height="180">
+      <img class="profile-photo" src="assets/profile.png" alt="Portrait of Daehyeon Choe" width="160" height="160">
       <h1>Daehyeon Choe</h1>
       <p class="profile-role">Medical AI Researcher</p>
-      <p class="profile-bio">Researching medical imaging and language technologies for healthcare.</p>
+      <p class="profile-bio">M.S. student at Seoul National University &amp; AI Researcher at SNUH, working on medical imaging, clinical language models, and trustworthy healthcare AI.</p>
       <ul class="profile-links">
-        <li><span aria-hidden="true">&#8962;</span><span>Seoul National University<br>Seoul National University Hospital</span></li>
-        <li><span aria-hidden="true">&#9993;</span><a href="mailto:dablro12@snu.ac.kr">Email</a></li>
-        <li><span aria-hidden="true">&#8599;</span><a href="https://github.com/dablro12">GitHub</a></li>
-        <li><span aria-hidden="true">&#8599;</span><a href="https://orcid.org/0009-0004-2037-8761">ORCID</a></li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18"/>
+              <path d="M5 21V7l7-4 7 4v14"/>
+              <path d="M9 21v-6h6v6"/>
+            </svg>
+          </span>
+          <span>Seoul National University<br>Dept. of Transdisciplinary Medicine, SNUH</span>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+          </span>
+          <a href="mailto:dablro12@snu.ac.kr">dablro12@snu.ac.kr</a>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+            </svg>
+          </span>
+          <a href="https://github.com/dablro12" target="_blank" rel="noopener noreferrer">github.com/dablro12</a>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </span>
+          <a href="https://www.linkedin.com/in/%EB%8C%80%ED%98%84-%EC%B5%9C-b06372267/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M8.5 9.5v6"/>
+              <circle cx="8.5" cy="7" r="0.7" fill="currentColor" stroke="none"/>
+              <path d="M11.5 9.5h2a3 3 0 0 1 0 6h-2v-6Z"/>
+            </svg>
+          </span>
+          <a href="https://orcid.org/0009-0004-2037-8761" target="_blank" rel="noopener noreferrer">0009-0004-2037-8761</a>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6"/>
+              <path d="M10 3v6.5L5.2 18a2 2 0 0 0 1.7 3h10.2a2 2 0 0 0 1.7-3L14 9.5V3"/>
+              <path d="M8.5 14h7"/>
+            </svg>
+          </span>
+          <a href="https://medisc.org/bbs/board.php?bo_table=researcher" target="_blank" rel="noopener noreferrer">SNUH MeDisc Lab</a>
+        </li>
       </ul>
     </aside>
+
     <main id="main" class="content">
       <section id="about" aria-labelledby="about-heading">
-        <p class="eyebrow">MEDICAL AI &middot; SEOUL, SOUTH KOREA</p>
-        <h2 class="page-heading" id="about-heading">About me</h2>
-        <p class="intro">I am a medical AI researcher interested in building and evaluating AI systems for healthcare, with a focus on medical images and clinical documents.</p>
-        <p>I am pursuing an M.S. in Medical Informatics at Seoul National University and work as an AI researcher at the Medical Imaging &amp; Spatial Computing Laboratory at Seoul National University Hospital. My work spans medical image analysis, natural language processing, and the development of practical AI systems with clinical collaborators.</p>
+        <p class="eyebrow">About &nbsp;/&nbsp; Seoul, South Korea</p>
+        <h2 class="page-heading" id="about-heading">Building reliable AI for real-world healthcare.</h2>
+        <p class="intro">I develop and evaluate medical imaging, clinical document AI, and vision-language systems alongside clinicians to bridge research prototypes and hospital workflows.</p>
+        <p class="about-copy">I am an M.S. student in Medical Informatics at Seoul National University and an AI Researcher in the Department of Transdisciplinary Medicine (Medical Imaging &amp; Spatial Computing Laboratory) at Seoul National University Hospital. My work spans clinical dataset curation, model architecture design, rigorous validation, and on-premises deployment.</p>
+
+        <div class="highlights-strip" aria-label="Selected academic highlights">
+          <div class="highlight-item">
+            <span class="highlight-title">Scientific Reports (2026)</span>
+            <span class="highlight-detail">Coronary angiography segmentation</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">1st Place &middot; Trauma THOMPSON</span>
+            <span class="highlight-detail">Emergency hand tracking (Task 2)</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">2&times; KOSMI Awards</span>
+            <span class="highlight-detail">Best Paper (&rsquo;24) &amp; Best Poster (&rsquo;25)</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">KHIDI President&rsquo;s Award</span>
+            <span class="highlight-detail">MOHW Medical AI Competition (&rsquo;24)</span>
+          </div>
+        </div>
+
         <h3 class="minor-heading">Research interests</h3>
-        <ul class="interest-list"><li>Medical image analysis</li><li>Medical language and document AI</li><li>Reliable and explainable AI</li></ul>
+        <ul class="interest-list">
+          <li>Medical Imaging AI</li>
+          <li>Multi-modal LLMs &amp; Document AI</li>
+          <li>Computer Vision</li>
+          <li>Agentic AI</li>
+          <li>Physical AI</li>
+        </ul>
       </section>
 
       <section id="research" aria-labelledby="research-heading">
-        <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2 id="research-heading">Research</h2></div></div>
-        <p class="section-intro">Selected projects across medical imaging, clinical documents, and computer vision.</p>
-        <article class="entry"><div class="entry-top"><h3>Medical document matching</h3><span class="tag">Medical NLP &middot; 2025</span></div><p>Research on natural language processing for matching medical documents with administrative requirements.</p><p class="entry-note">First-author research recognized with a KOSMI Best Poster Award in 2025.</p></article>
-        <article class="entry"><div class="entry-top"><h3>Coronary artery segmentation</h3><span class="tag">Medical imaging &middot; Mar&ndash;Jun 2025</span></div><p>Contributed to research on refined annotations and specialized augmentation for small coronary arteries in angiography.</p><p class="entry-note"><a href="https://doi.org/10.1038/s41598-026-72249-9">Read the paper <span aria-hidden="true">&#8599;</span></a></p></article>
-        <article class="entry"><div class="entry-top"><h3>Hand tracking in emergency procedures</h3><span class="tag">Computer vision &middot; May&ndash;Sep 2025</span></div><p>Studied hand tracking in egocentric video, where occlusion and rapid motion can cause detection errors to propagate through a tracking system.</p><p class="entry-note">Trauma THOMPSON Challenge 2025 &middot; Task 2 team first place</p></article>
-        <article class="entry"><div class="entry-top"><h3>Ovarian ultrasound image preprocessing</h3><span class="tag">Ultrasound &ndash; Dec 2023&ndash;Jun 2024</span></div><p>Developed a GAN-based inpainting approach to remove overlaid annotations from ovarian ultrasound images for downstream classification.</p><p class="entry-note">First-author research recognized with a KOSMI Best Paper Award in 2024.</p></article>
-        <article class="entry"><div class="entry-top"><h3>Multi-loss optimization for MRI synthesis</h3><span class="tag">Medical imaging &middot; 2023</span></div><p>Investigated coefficient-of-variation-based weighting of multiple loss functions for MR image synthesis.</p><p class="entry-note">First-author oral and poster presentation &middot; 2023</p></article>
-        <article class="entry"><div class="entry-top"><h3>Thyroid ultrasound research</h3><span class="tag">Ultrasound</span></div><p>Research on medical AI using thyroid ultrasound images.</p></article>
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="research-heading">Selected Research</h2>
+        </div>
+        <p class="section-intro">Selected projects across clinical NLP, medical imaging, computer vision, and multimodal robotics. Click any figure to inspect it at full resolution.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter research projects by area">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">
+            All <span class="filter-count">8</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="nlp" aria-pressed="false">
+            Clinical NLP &amp; OCR <span class="filter-count">3</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="imaging" aria-pressed="false">
+            Medical Imaging <span class="filter-count">2</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="vision" aria-pressed="false">
+            Vision &amp; Robotics <span class="filter-count">3</span>
+          </button>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- 1. Featured: Standardizing medical document names -->
+          <article class="project featured" data-category="nlp">
+            <div class="project-media">
+              <div class="project-image is-diagram">
+                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Standardizing medical document names">
+                  <img
+                    src="assets/document-matching.png"
+                    alt="BERT-based multi-class matching pipeline and evaluation for standardizing hospital insurance document names"
+                    data-caption="Standardizing medical document names — BERT-based multi-class matching architecture and model evaluation (KOSMI 2025)."
+                    loading="lazy">
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="7"/>
+                      <path d="m21 21-4.3-4.3"/>
+                      <path d="M11 8v6M8 11h6"/>
+                    </svg>
+                    Zoom
+                  </span>
+                </button>
+              </div>
+              <div class="figure-switcher" role="group" aria-label="Figures for Standardizing medical document names">
+                <button
+                  type="button"
+                  class="figure-tab is-active"
+                  aria-pressed="true"
+                  data-src="assets/document-matching.png"
+                  data-alt="BERT-based multi-class matching pipeline and evaluation for standardizing hospital insurance document names"
+                  data-caption="Standardizing medical document names — BERT-based multi-class matching architecture and model evaluation (KOSMI 2025)."
+                  data-fit="contain">
+                  BERT Matching
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/document-pipeline.png"
+                  data-alt="Automated LLM-assisted document collection and data augmentation pipeline using ScrappingAnt and Gemini"
+                  data-caption="Standardizing medical document names — Automated LLM-assisted document collection and data augmentation pipeline (ScrappingAnt + Gemini)."
+                  data-fit="contain">
+                  LLM Data Pipeline
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">Clinical NLP &amp; OCR &middot; Mar&ndash;Jun 2025</p>
+              <h3>Standardizing medical document names</h3>
+              <p>Built an automated LLM-assisted document collection pipeline (ScrappingAnt + Gemini) and a BERT-based multi-class matching model (Kr-BERT / Ko-BERT / Km-BERT) with LLM data augmentation to map heterogeneous insurance document names to standardized hospital categories, paired with an LLM-supported staff information service.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>Kr-BERT / Ko-BERT / Km-BERT</li>
+                <li>LLM Augmentation</li>
+                <li>Document Matching</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">First-author Best Poster Award &middot; KOSMI 2025</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Verifier-guided clinical document extraction -->
+          <article class="project" data-category="nlp">
+            <div class="project-body">
+              <p class="project-meta">Clinical NLP &amp; OCR &middot; 2026</p>
+              <h3>Verifier-guided clinical document extraction</h3>
+              <p>Designed an OCR-grounded clinical record digitization workflow for brain-dead donor records combining LLMs and VLMs with structured verification feedback and selective retries to improve field-level extraction reliability.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>LLMs &amp; VLMs</li>
+                <li>OCR Verification</li>
+                <li>Selective Retries</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">First-author Oral &amp; Poster &middot; CDE 2026</p>
+                <div class="project-actions">
+                  <a class="action-link" href="https://github.com/dablro12/snuh-braindead-paper-ocr" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Ovarian ultrasound analysis & Age-DMoE-Cystnet -->
+          <article class="project" data-category="imaging">
+            <div class="project-body">
+              <p class="project-meta">Medical Imaging &middot; Dec 2023&ndash;2026</p>
+              <h3>Ovarian ultrasound analysis &amp; Age-DMoE-Cystnet</h3>
+              <p>Manually annotated 2,417 ovarian ultrasound images and built a GAN-based marker-removal inpainting and augmentation pipeline (KOSMI 2024 Best Paper). Extended into Age-DMoE-Cystnet, an Age-Decoupled Mixture-of-Experts architecture with Soft Age Prior Loss for three-class adnexal mass classification with released inference code and weights.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>Ultrasound</li>
+                <li>GAN Inpainting</li>
+                <li>Mixture-of-Experts</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">First-author Best Paper Award &middot; KOSMI 2024</p>
+                <div class="project-actions">
+                  <a class="action-link" href="https://github.com/dablro12/Age-DMoE-Cystnet" target="_blank" rel="noopener noreferrer">
+                    Age-DMoE-Cystnet (Code + Weights)
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a class="action-link" href="https://github.com/dablro12/OvarianCystNet" target="_blank" rel="noopener noreferrer">
+                    OvarianCystNet
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Hand tracking in emergency procedures -->
+          <article class="project" data-category="vision">
+            <div class="project-media">
+              <div class="project-image">
+                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Hand tracking in emergency procedures">
+                  <img
+                    src="assets/surgical-tracking.png"
+                    alt="First-person hand tracking during a simulated emergency trauma procedure on a mannequin"
+                    data-caption="Hand tracking in emergency procedures — First-person tracking using MedSAM and Deep SORT during simulated trauma care."
+                    loading="lazy">
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="7"/>
+                      <path d="m21 21-4.3-4.3"/>
+                      <path d="M11 8v6M8 11h6"/>
+                    </svg>
+                    Zoom
+                  </span>
+                </button>
+              </div>
+              <div class="figure-switcher" role="group" aria-label="Figures for Hand tracking in emergency procedures">
+                <button
+                  type="button"
+                  class="figure-tab is-active"
+                  aria-pressed="true"
+                  data-src="assets/surgical-tracking.png"
+                  data-alt="First-person hand tracking during a simulated emergency trauma procedure on a mannequin"
+                  data-caption="Hand tracking in emergency procedures — First-person tracking using MedSAM and Deep SORT during simulated trauma care."
+                  data-fit="cover">
+                  Procedure Tracking
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/tracking-method.png"
+                  data-alt="Box Trimmer preprocessing diagram illustrating bounding-box filtering for stable emergency hand tracking"
+                  data-caption="Hand tracking in emergency procedures — Box Trimmer (Fig. 7) preprocessing method to filter noisy bounding boxes."
+                  data-fit="contain">
+                  Box Trimmer (Fig. 7)
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">Vision &amp; Robotics &middot; May&ndash;Sep 2025</p>
+              <h3>Hand tracking in emergency procedures</h3>
+              <p>Designed a first-person hand tracking pipeline combining MedSAM, Deep SORT, and a Box Trimmer preprocessing method to filter noisy bounding-box annotations and stabilize tracking during simulated trauma procedures.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>MedSAM</li>
+                <li>Deep SORT</li>
+                <li>Box Trimmer</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">Team 1st Place &middot; Trauma THOMPSON Challenge, Task 2</p>
+                <div class="project-actions">
+                  <a class="action-link" href="https://snuh.medisc.org/bbs/board.php?bo_table=notice&amp;wr_id=68" target="_blank" rel="noopener noreferrer">
+                    Lab Announcement
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Thyroid ultrasound & multimodal robotics -->
+          <article class="project" data-category="vision">
+            <div class="project-media">
+              <div class="project-image">
+                <button type="button" class="lightbox-trigger" aria-label="Inspect figure: Thyroid ultrasound and multimodal robotics">
+                  <img
+                    src="assets/robot-phantom.png"
+                    alt="Thyroid ultrasound robotic scanning setup using a neck phantom and synchronized sensors"
+                    data-caption="Thyroid ultrasound &amp; multimodal robotics — Physical neck phantom scanning setup with synchronized ultrasound, wrist camera, and robot joint streams."
+                    loading="lazy">
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="7"/>
+                      <path d="m21 21-4.3-4.3"/>
+                      <path d="M11 8v6M8 11h6"/>
+                    </svg>
+                    Zoom
+                  </span>
+                </button>
+              </div>
+              <div class="figure-switcher" role="group" aria-label="Figures for Thyroid ultrasound and multimodal robotics">
+                <button
+                  type="button"
+                  class="figure-tab is-active"
+                  aria-pressed="true"
+                  data-src="assets/robot-phantom.png"
+                  data-alt="Thyroid ultrasound robotic scanning setup using a neck phantom and synchronized sensors"
+                  data-caption="Thyroid ultrasound &amp; multimodal robotics — Physical neck phantom scanning setup with synchronized ultrasound, wrist camera, and robot joint streams."
+                  data-fit="cover">
+                  Neck Phantom Setup
+                </button>
+                <button
+                  type="button"
+                  class="figure-tab"
+                  aria-pressed="false"
+                  data-src="assets/robot-simulation.png"
+                  data-alt="NVIDIA Isaac Sim robotic ultrasound simulation environment"
+                  data-caption="Thyroid ultrasound &amp; multimodal robotics — NVIDIA Isaac Sim digital twin environment for robotic ultrasound."
+                  data-fit="cover">
+                  Isaac Sim
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta">Vision &amp; Robotics &middot; Aug 2025&ndash;Aug 2026</p>
+              <h3>Thyroid ultrasound &amp; multimodal robotics</h3>
+              <p>Developed a ResUNet-based thyroid lobe segmentation model alongside a synchronized multimodal data acquisition pipeline integrating ultrasound imagery, wrist camera streams, robot joint states, and Isaac Sim environments.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>ResUNet</li>
+                <li>Multimodal Data</li>
+                <li>NVIDIA Isaac Sim</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">Multimodal ultrasound &amp; simulation pipeline</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Video-based Parkinson's assessment & dashboard -->
+          <article class="project" data-category="vision">
+            <div class="project-body">
+              <p class="project-meta">Vision &amp; Robotics &middot; 2025&ndash;2026</p>
+              <h3>Video-based Parkinson&rsquo;s assessment &amp; dashboard</h3>
+              <p>Built a vision-language workflow to propose UPDRS scores and supporting clinical rationale from assessment videos, paired with dyskinesia reporting and an interactive clinical visualization dashboard.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>Vision-Language Models</li>
+                <li>UPDRS Scoring</li>
+                <li>Clinical Dashboard</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">Vision-language UPDRS &amp; interactive dashboard</p>
+                <div class="project-actions">
+                  <a class="action-link" href="https://pd-dashboard-ten.vercel.app" target="_blank" rel="noopener noreferrer">
+                    Live Dashboard
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a class="action-link" href="https://github.com/dablro12/snuh_hawkeye_updrs" target="_blank" rel="noopener noreferrer">
+                    UPDRS Repo
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a class="action-link" href="https://github.com/dablro12/Dyskinesia-report" target="_blank" rel="noopener noreferrer">
+                    Dyskinesia Report
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. On-premises hospital document matching -->
+          <article class="project" data-category="nlp">
+            <div class="project-body">
+              <p class="project-meta">Clinical NLP &amp; OCR &middot; Dec 2023&ndash;Jan 2025</p>
+              <h3>On-premises hospital document matching</h3>
+              <p>Built a retrieval-augmented document matching service powered by Llama 3.1 for air-gapped on-premises hospital deployment, shaped directly by requirements interviews with hospital administrative staff.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>RAG</li>
+                <li>Llama 3.1</li>
+                <li>On-Premises Deployment</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">On-premises RAG for hospital workflows</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Coronary angiography segmentation -->
+          <article class="project" data-category="imaging">
+            <div class="project-body">
+              <p class="project-meta">Medical Imaging &middot; Mar&ndash;Jun 2025</p>
+              <h3>Coronary angiography segmentation</h3>
+              <p>Contributed to fine-grained annotation refinement and specialized data augmentation strategies to improve segmentation of minor epicardial coronary arteries in X-ray angiography.</p>
+              <ul class="method-tags" aria-label="Methods used">
+                <li>X-ray Angiography</li>
+                <li>Vessel Segmentation</li>
+                <li>Data Augmentation</li>
+              </ul>
+              <div class="project-footer">
+                <p class="project-outcome">Published in Scientific Reports, 2026</p>
+                <div class="project-actions">
+                  <a class="action-link" href="https://doi.org/10.1038/s41598-026-72249-9" target="_blank" rel="noopener noreferrer">
+                    Scientific Reports (DOI)
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-work">
+          <h3>Additional Research</h3>
+          <ul>
+            <li>
+              <strong>Clinical skills assessment (CPX) &middot; 2025</strong>
+              <p>Fine-tuned Korean medical speech transcription and built an LLM-based dialogue evaluation system for clinical practice examinations.</p>
+              <div class="inline-links">
+                <a href="https://github.com/dablro12/Kor_Med_Speech_to_Text" target="_blank" rel="noopener noreferrer">
+                  Kor_Med_Speech_to_Text
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a href="https://github.com/dablro12/CPX-Avatar" target="_blank" rel="noopener noreferrer">
+                  CPX-Avatar
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </li>
+            <li>
+              <strong>MRI synthesis multi-loss optimization &middot; 2023</strong>
+              <p>Investigated coefficient-of-variation-based automatic multi-loss weighting for MR image synthesis (First-author oral &amp; poster, ICMRI/KSMRM 2023).</p>
+              <div class="inline-links">
+                <a href="https://github.com/dablro12/CoV-weight-Loss" target="_blank" rel="noopener noreferrer">
+                  CoV-weight-Loss
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </li>
+            <li>
+              <strong>Patient safety &amp; rehabilitation vision &middot; 2024&ndash;2025</strong>
+              <p>Built MediaPipe-based pose estimation and motion feedback workflows for tic-patient monitoring and rehabilitation.</p>
+              <div class="inline-links">
+                <a href="https://github.com/dablro12/Psycho-Detector" target="_blank" rel="noopener noreferrer">
+                  Psycho-Detector
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a href="https://github.com/dablro12/shooting-tracker-feedback-AI" target="_blank" rel="noopener noreferrer">
+                  shooting-tracker-feedback-AI
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="opensource" aria-labelledby="opensource-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Public Repositories</p>
+          <h2 id="opensource-heading">Open Source &amp; Engineering Tools</h2>
+        </div>
+        <p class="section-intro">Publicly released benchmarks, clinical machine learning pipelines, agent workflows, and annotation utilities.</p>
+
+        <div class="oss-grid">
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>
+                <a href="https://github.com/dablro12/kor-med-bench" target="_blank" rel="noopener noreferrer">
+                  kor-med-bench
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </h3>
+              <span class="oss-tag">Benchmark</span>
+            </div>
+            <p>Korean medical LLM &amp; AI evaluation benchmark for systematic assessment of clinical language models.</p>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>Adolescent Psychiatry Clinical ML</h3>
+              <span class="oss-tag">Clinical ML</span>
+            </div>
+            <p>Machine learning risk modeling for Korean adolescent oppositional defiant / disruptive impulse-control disorders and suicidality.</p>
+            <div class="inline-links">
+              <a href="https://github.com/dablro12/korean-adolescent-odd-diccd-ml" target="_blank" rel="noopener noreferrer">
+                korean-adolescent-odd-diccd-ml
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a href="https://github.com/dablro12/korean-adolescent-suicidality-ml" target="_blank" rel="noopener noreferrer">
+                korean-adolescent-suicidality-ml
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>
+                <a href="https://github.com/dablro12/chest-segmentation" target="_blank" rel="noopener noreferrer">
+                  chest-segmentation
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </h3>
+              <span class="oss-tag">Medical Imaging</span>
+            </div>
+            <p>Catheter and electrode segmentation on neonatal infantograms to support pediatric radiology workflows.</p>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>AI Agent Skills &amp; vLLM Workflows</h3>
+              <span class="oss-tag">Agents &amp; vLLM</span>
+            </div>
+            <p>Reusable agent skill modules and self-hosted vLLM multi-agent RFP automation pipelines.</p>
+            <div class="inline-links">
+              <a href="https://github.com/dablro12/eiden-skills" target="_blank" rel="noopener noreferrer">
+                eiden-skills
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a href="https://github.com/dablro12/openclaw-vllm-rfp-agents" target="_blank" rel="noopener noreferrer">
+                openclaw-vllm-rfp-agents
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>Model Context Protocol (MCP) Servers</h3>
+              <span class="oss-tag">MCP</span>
+            </div>
+            <p>Python MCP servers for public emergency safety data and structured tool integrations.</p>
+            <div class="inline-links">
+              <a href="https://github.com/dablro12/modu-emergencybell-mcp" target="_blank" rel="noopener noreferrer">
+                modu-emergencybell-mcp
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a href="https://github.com/dablro12/nidonnaesan-mcp" target="_blank" rel="noopener noreferrer">
+                nidonnaesan-mcp
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="oss-card">
+            <div class="oss-header">
+              <h3>
+                <a href="https://github.com/dablro12/Vvannot" target="_blank" rel="noopener noreferrer">
+                  Vvannot
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </h3>
+              <span class="oss-tag">Tooling</span>
+            </div>
+            <p>Open-source Python video object tracking annotation tool built for computer vision dataset curation.</p>
+          </article>
+        </div>
+
+        <p class="oss-footer">
+          <a class="action-link" href="https://github.com/dablro12?tab=repositories" target="_blank" rel="noopener noreferrer">
+            View all repositories on GitHub
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </p>
       </section>
 
       <section id="publications" aria-labelledby="publications-heading">
-        <div class="section-heading"><div><p class="eyebrow">RESEARCH OUTPUT</p><h2 id="publications-heading">Publications &amp; presentations</h2></div></div>
-        <h3 class="subsection-heading">Journal article</h3>
-        <div class="citation"><p>Kim DH, Moon S, <strong>Choe D</strong>, et al. &ldquo;Refined annotations and specialized augmentation for minor epicardial arteries in coronary angiography.&rdquo; <em>Scientific Reports</em>, 2026.</p><a href="https://doi.org/10.1038/s41598-026-72249-9">doi:10.1038/s41598-026-72249-9 &#8599;</a></div>
-        <h3 class="subsection-heading">Selected conference presentations</h3>
-        <div class="timeline">
-          <div class="timeline-row"><div class="date">Feb 2026</div><div><strong>Society for Computational Design and Engineering conference</strong><p>First-author oral and poster presentations.</p></div></div>
-          <div class="timeline-row"><div class="date">Jun 2025</div><div><strong>Korean Society of Medical Informatics Conference</strong><p>First-author poster &middot; Medical document matching.</p></div></div>
-          <div class="timeline-row"><div class="date">Jun 2024</div><div><strong>Korean Society of Medical Informatics Spring Conference</strong><p>First-author presentation &middot; Ovarian ultrasound image analysis.</p></div></div>
-          <div class="timeline-row"><div class="date">2023</div><div><strong>Korean Society of Magnetic Resonance in Medicine conference</strong><p>First-author oral and poster presentations &middot; MRI synthesis.</p></div></div>
+        <div class="section-heading">
+          <p class="eyebrow">Research Output</p>
+          <h2 id="publications-heading">Publications, Presentations &amp; Awards</h2>
         </div>
-        <h3 class="subsection-heading">Selected awards</h3>
+
+        <h3 class="subsection-heading">Journal Article</h3>
+        <div class="citation">
+          <p>Kim DH, Moon S, <strong>Choe D</strong>, et al. &ldquo;Refined annotations and specialized augmentation for minor epicardial arteries in coronary angiography.&rdquo; <em>Scientific Reports</em>, 2026.</p>
+          <a class="external-inline" href="https://doi.org/10.1038/s41598-026-72249-9" target="_blank" rel="noopener noreferrer">
+            doi:10.1038/s41598-026-72249-9
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <h3 class="subsection-heading">Published Conference Paper</h3>
+        <div class="citation">
+          <p><strong>Choe D</strong>, Jeong S, Kong HJ. &ldquo;Privacy-Preserving Ultrasound Image De-Marker Model (PPUIDM): Deep Learning-based De-Identification Medical Image Web Service.&rdquo; <em>Proceedings of the Korean Society of Computer Information Summer Conference</em>, Vol. 32, No. 2, Jul 2024.</p>
+          <a class="external-inline" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926060" target="_blank" rel="noopener noreferrer">
+            DBpia
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <h3 class="subsection-heading">Selected Conference Presentations</h3>
         <div class="timeline">
-          <div class="timeline-row"><div class="date">2025</div><div><strong>Team first place, Trauma THOMPSON Challenge</strong><p>Task 2: Emergency Procedure Hand Tracking &middot; <a href="https://snuh.medisc.org/bbs/board.php?bo_table=notice&amp;wr_id=68">Lab announcement &#8599;</a></p></div></div>
-          <div class="timeline-row"><div class="date">Jun 2025</div><div><strong>Best Poster Award</strong><p>Korean Society of Medical Informatics &middot; First author</p></div></div>
-          <div class="timeline-row"><div class="date">Dec 2024</div><div><strong>President&rsquo;s Award, Korea Health Industry Development Institute</strong><p>Medical AI Idea Competition &middot; Ministry of Health and Welfare</p></div></div>
-          <div class="timeline-row"><div class="date">Jun 2024</div><div><strong>Best Paper Award</strong><p>Korean Society of Medical Informatics &middot; First author</p></div></div>
+          <div class="timeline-row">
+            <div class="date">Feb 2026</div>
+            <div>
+              <strong>Society for Computational Design and Engineering (CDE) Conference</strong>
+              <p>First-author oral and poster presentations &middot; Verifier-guided clinical document extraction.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Jun 2025</div>
+            <div>
+              <strong>Korean Society of Medical Informatics (KOSMI) Conference</strong>
+              <p>First-author poster &middot; Medical document matching.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Jun 2024</div>
+            <div>
+              <strong>Korean Society of Medical Informatics (KOSMI) Spring Conference</strong>
+              <p>First-author presentation &middot; Ovarian ultrasound image analysis.</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">2023</div>
+            <div>
+              <strong>International Congress on Magnetic Resonance Imaging (ICMRI / KSMRM)</strong>
+              <p>First-author oral and poster presentations &middot; MRI synthesis multi-loss optimization.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subsection-heading">Selected Awards</h3>
+        <div class="timeline">
+          <div class="timeline-row">
+            <div class="date">2025</div>
+            <div>
+              <strong>Team First Place, Trauma THOMPSON Challenge</strong>
+              <p>
+                Task 2: Emergency Procedure Hand Tracking &middot;
+                <a class="external-inline" href="https://snuh.medisc.org/bbs/board.php?bo_table=notice&amp;wr_id=68" target="_blank" rel="noopener noreferrer">
+                  Lab announcement
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Jun 2025</div>
+            <div>
+              <strong>Best Poster Award</strong>
+              <p>Korean Society of Medical Informatics (KOSMI) &middot; First author</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Dec 2024</div>
+            <div>
+              <strong>President&rsquo;s Award, Korea Health Industry Development Institute (KHIDI)</strong>
+              <p>
+                Ministry of Health and Welfare Medical AI Idea Competition &middot; <em>&ldquo;Generative AI-based motion analysis diary system for monitoring post-medication side effects in Parkinson&rsquo;s disease patients.&rdquo;</em> Prize funds donated to the SNUH Institute of Convergence Medicine.
+                <a class="external-inline" href="https://www.snuh.org/vom/47/sub15.html" target="_blank" rel="noopener noreferrer">
+                  SNUH Webzine VOM Interview
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Jun 2024</div>
+            <div>
+              <strong>Best Paper Award</strong>
+              <p>Korean Society of Medical Informatics (KOSMI) &middot; First author</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subsection-heading">Media &amp; Press</h3>
+        <div class="timeline">
+          <div class="timeline-row">
+            <div class="date">2025</div>
+            <div>
+              <strong>SNUH Webzine VOM (Issue 47) &mdash; Donation Interview &amp; Feature</strong>
+              <p>
+                Featured with SNUH Department of Transdisciplinary Medicine colleagues on donating Medical AI competition prize funds to support future convergence medicine research. &middot;
+                <a class="external-inline" href="https://www.snuh.org/vom/47/sub15.html" target="_blank" rel="noopener noreferrer">
+                  Donation Interview
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                &nbsp;&middot;&nbsp;
+                <a class="external-inline" href="https://www.snuh.org/vom/47/sub19.html" target="_blank" rel="noopener noreferrer">
+                  Feature Story
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
       <section id="experience" aria-labelledby="experience-heading">
-        <div class="section-heading"><div><p class="eyebrow">BACKGROUND</p><h2 id="experience-heading">Experience</h2></div></div>
+        <div class="section-heading">
+          <p class="eyebrow">Background</p>
+          <h2 id="experience-heading">Experience &amp; Community</h2>
+        </div>
         <div class="timeline">
-          <div class="timeline-row"><div class="date">Dec 2023 &ndash; Present</div><div><strong>AI Researcher</strong><p>Medical Imaging &amp; Spatial Computing Laboratory<br>Seoul National University Hospital</p></div></div>
-          <div class="timeline-row"><div class="date">Dec 2022 &ndash; Dec 2023</div><div><strong>Undergraduate Researcher</strong><p>Augmented Intelligence Medical Imaging Laboratory<br>Hankuk University of Foreign Studies</p></div></div>
+          <div class="timeline-row">
+            <div class="date">Dec 2023 &ndash; Present</div>
+            <div>
+              <strong>AI Researcher</strong>
+              <p>Medical Imaging &amp; Spatial Computing Laboratory, Department of Transdisciplinary Medicine<br>Seoul National University Hospital</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Aug 2024 &ndash; Present</div>
+            <div>
+              <strong>Campus Leader &amp; Core Member</strong>
+              <p>Notion Seoul Community &middot; Notion Korea<br>Community workshops, productivity workflows, and student outreach</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Dec 2022 &ndash; Dec 2023</div>
+            <div>
+              <strong>Undergraduate Researcher</strong>
+              <p>Augmented Intelligence Medical Imaging Laboratory<br>Hankuk University of Foreign Studies</p>
+            </div>
+          </div>
         </div>
       </section>
+
       <section id="education" aria-labelledby="education-heading">
-        <div class="section-heading"><div><p class="eyebrow">ACADEMIC TRAINING</p><h2 id="education-heading">Education</h2></div></div>
+        <div class="section-heading">
+          <p class="eyebrow">Academic Training</p>
+          <h2 id="education-heading">Education</h2>
+        </div>
         <div class="timeline">
-          <div class="timeline-row"><div class="date">Mar 2025 &ndash; Feb 2027 <span>Expected</span></div><div><strong>Seoul National University</strong><p>M.S. in Medical Informatics</p></div></div>
-          <div class="timeline-row"><div class="date">Mar 2019 &ndash; Feb 2025</div><div><strong>Hankuk University of Foreign Studies</strong><p>B.Eng. in Biomedical Engineering</p></div></div>
+          <div class="timeline-row">
+            <div class="date">Mar 2025 &ndash; Feb 2027 <span>Expected</span></div>
+            <div>
+              <strong>Seoul National University</strong>
+              <p>M.S. in Medical Informatics</p>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <div class="date">Mar 2019 &ndash; Feb 2025</div>
+            <div>
+              <strong>Hankuk University of Foreign Studies</strong>
+              <p>B.Eng. in Biomedical Engineering</p>
+            </div>
+          </div>
         </div>
       </section>
+
       <section id="skills" aria-labelledby="skills-heading">
-        <div class="section-heading"><div><p class="eyebrow">METHODS &amp; TOOLS</p><h2 id="skills-heading">Technical skills</h2></div></div>
-        <div class="timeline">
-          <div class="timeline-row"><div class="date">Programming &amp; data</div><div><strong>Python, SQL</strong></div></div>
-          <div class="timeline-row"><div class="date">AI &amp; machine learning</div><div><strong>PyTorch, computer vision, large language models</strong></div></div>
-          <div class="timeline-row"><div class="date">Robotics &amp; simulation</div><div><strong>ROS, Isaac Sim</strong></div></div>
+        <div class="section-heading">
+          <p class="eyebrow">Methods &amp; Tools</p>
+          <h2 id="skills-heading">Technical Skills</h2>
+        </div>
+        <div class="skills-list">
+          <div class="skill-group">
+            <h3>Languages &amp; Data</h3>
+            <ul class="skill-tags">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Git</li>
+              <li>Docker</li>
+              <li>Linux</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Medical Imaging &amp; Vision</h3>
+            <ul class="skill-tags">
+              <li>PyTorch</li>
+              <li>MedSAM</li>
+              <li>U-Net / ResUNet</li>
+              <li>Deep SORT</li>
+              <li>MediaPipe</li>
+              <li>Ultrasound &amp; MRI</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>LLMs, VLMs &amp; Agents</h3>
+            <ul class="skill-tags">
+              <li>RAG</li>
+              <li>vLLM</li>
+              <li>Hugging Face</li>
+              <li>OCR / Document AI</li>
+              <li>MCP</li>
+              <li>Multi-Agent Workflows</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Robotics &amp; Simulation</h3>
+            <ul class="skill-tags">
+              <li>ROS</li>
+              <li>NVIDIA Isaac Sim</li>
+              <li>Sim-to-Real</li>
+            </ul>
+          </div>
         </div>
       </section>
     </main>
   </div>
-  <footer class="footer"><div><span>&copy; 2026 Daehyeon Choe</span><a href="#top">Back to top &#8593;</a></div></footer>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span id="copyright">&copy; 2026 Daehyeon Choe</span>
+      <a class="back-to-top" href="#top">
+        Back to top
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Accessible Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

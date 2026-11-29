@@ -1,15 +1,19 @@
-# Daehyeon Choe | Medical AI
+# Daehyeon Choe | Medical AI Researcher
 
-A static academic portfolio published with GitHub Pages. No build tool or package installation is required.
+A static academic portfolio published with GitHub Pages at [dablro12.github.io](https://dablro12.github.io/). No build tool or package installation is required.
+
+## Structure
+
+- `index.html` — Profile sidebar, highlights strip, filterable selected research, open-source repositories, publications, presentations, awards, experience, education, and technical skills.
+- `style.css` — Editorial academic typography (`Source Serif 4` + `DM Sans`), responsive grid layout, sticky translucent masthead, figure switchers, and accessible lightbox styling.
+- `script.js` — Active-section scrollspy, research category filter pills, per-card figure switcher tabs, accessible image lightbox, and dynamic copyright year.
+- `assets/` — Profile portrait and verified public research figures.
 
 ## Updating the site
 
-- Edit `index.html` for the profile, research, publications, presentations, awards, experience, education, and technical skills. Verify names, dates, authorship, and claims against source materials before publishing.
-- The profile photograph is `assets/profile.png`. Replace the file or update the image path in `index.html`.
-- Edit `style.css` for typography, colors, spacing, and responsive layouts.
-- Preview `index.html` in a browser, then commit and push changes to the publishing branch. Check **Settings > Pages** and **Actions** in the GitHub repository for deployment status.
-- Do not publish confidential research details or images without checking their permitted public scope.
+- Edit `index.html` to update research items, links, publications, or biographical details. Verify all names, dates, authorship, and public scope before publishing.
+- Preview `index.html` locally in a browser, then commit and push changes to the publishing branch.
 
 ## Design reference
 
-The profile sidebar, navigation, and content-first academic layout draw inspiration from [Academic Pages](https://academicpages.github.io/). This site is independently written in static HTML and CSS.
+The profile sidebar, navigation, and content-first academic layout draw inspiration from [Academic Pages](https://academicpages.github.io/). This site is independently written in static HTML, CSS, and vanilla JavaScript.
