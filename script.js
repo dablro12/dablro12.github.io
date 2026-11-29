@@ -5,7 +5,7 @@
   const copyrightEl = document.getElementById('copyright');
   if (copyrightEl) {
     const year = Math.max(2026, new Date().getFullYear());
-    copyrightEl.textContent = `\u00A9 ${year} Daehyeon Choe`;
+    copyrightEl.textContent = `\u00A9 ${year} Daehyeon (Eiden) Choe`;
   }
 
   // 2. Active-section scrollspy for masthead navigation
@@ -151,24 +151,22 @@
     });
   });
 
-  // 5. Accessible Lightbox modal for project figures
+  // 5. Accessible Lightbox modal for project figures & certificates
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
   const lightboxClose = document.getElementById('lightbox-close');
-  const triggers = Array.from(document.querySelectorAll('.lightbox-trigger'));
 
-  if (lightbox && lightboxImg && lightboxCaption && lightboxClose && triggers.length > 0) {
+  if (lightbox && lightboxImg && lightboxCaption && lightboxClose) {
     let lastTrigger = null;
 
-    function openLightbox(trigger) {
-      const img = trigger.querySelector('img');
-      if (!img) return;
+    function openLightbox(trigger, src, alt, caption) {
+      if (!src) return;
 
       lastTrigger = trigger;
-      lightboxImg.src = img.currentSrc || img.src;
-      lightboxImg.alt = img.alt || '';
-      lightboxCaption.textContent = img.dataset.caption || img.alt || '';
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || caption || '';
+      lightboxCaption.textContent = caption || alt || '';
 
       lightbox.hidden = false;
       document.body.classList.add('lightbox-open');
@@ -186,8 +184,25 @@
       }
     }
 
-    triggers.forEach((trigger) => {
-      trigger.addEventListener('click', () => openLightbox(trigger));
+    document.addEventListener('click', (event) => {
+      const figTrigger = event.target.closest('.lightbox-trigger');
+      if (figTrigger) {
+        const img = figTrigger.querySelector('img');
+        if (!img) return;
+        openLightbox(
+          figTrigger,
+          img.currentSrc || img.src,
+          img.alt || '',
+          img.dataset.caption || img.alt || ''
+        );
+        return;
+      }
+
+      const certBtn = event.target.closest('.cert-view-btn[data-lightbox-src]');
+      if (certBtn) {
+        const { lightboxSrc, lightboxCaption: caption } = certBtn.dataset;
+        openLightbox(certBtn, lightboxSrc, caption || certBtn.textContent.trim(), caption || '');
+      }
     });
 
     lightboxClose.addEventListener('click', closeLightbox);

@@ -192,8 +192,18 @@ button:focus-visible {
   font-family: var(--serif);
   font-size: 25px;
   line-height: 1.2;
-  margin: 20px 0 4px;
+  margin: 20px 0 6px;
   letter-spacing: -0.015em;
+}
+
+.sidebar h1 .profile-aka {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0;
+  margin-top: 2px;
 }
 
 .profile-role {
@@ -756,6 +766,37 @@ section:last-child {
 .inline-links a:hover,
 .external-inline:hover {
   text-decoration: underline;
+}
+
+.cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 7px;
+}
+
+.cert-view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--sans);
+  background: none;
+  border: 1px solid #cee0d7;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  line-height: 1.45;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.cert-view-btn:hover {
+  background: #edf5f1;
+  border-color: var(--accent);
+  color: var(--accent-hover);
 }
 
 /* Open Source Section */
