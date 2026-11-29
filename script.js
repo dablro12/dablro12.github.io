@@ -140,7 +140,7 @@
         if (alt) img.alt = alt;
         if (caption) img.dataset.caption = caption;
 
-        imageContainer.classList.toggle('is-diagram', fit === 'contain');
+        imageContainer.classList.toggle('is-diagram', fit === 'contain' || fit === 'diagram');
 
         tabs.forEach((other) => {
           const active = other === tab;
