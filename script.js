@@ -79,12 +79,6 @@
 
   function updateGridBalance() {
     projectCards.forEach((card) => card.classList.remove('project-wide'));
-    const visibleRegular = projectCards.filter(
-      (card) => !card.hidden && !card.classList.contains('featured')
-    );
-    if (visibleRegular.length % 2 === 1) {
-      visibleRegular[visibleRegular.length - 1].classList.add('project-wide');
-    }
   }
 
   if (filterButtons.length > 0 && projectCards.length > 0) {
