@@ -1,55 +1,111 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="의료 문서와 영상의 문제를 연구하는 최대현의 Medical AI 포트폴리오">
-  <meta name="theme-color" content="#f8f9f8">
+  <meta name="description" content="최대현의 의료 인공지능 연구와 프로젝트, 학력 및 경력을 소개합니다.">
   <title>최대현 | Medical AI</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-<a class="skip" href="#main">본문으로 바로가기</a>
-<header class="header shell">
-  <a class="brand" href="#top" aria-label="최대현 포트폴리오 처음으로"><span class="brand-mark">D.</span><span>최대현 <small>MEDICAL AI</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#work">프로젝트</a><a href="#about">소개</a><a href="mailto:dablro12@snu.ac.kr">연락하기 <span aria-hidden="true">↗</span></a></nav>
-</header>
-<main id="main">
-  <section class="hero shell" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="status-dot"></span> MEDICAL AI RESEARCHER</p>
-      <h1 id="hero-title">의료 데이터를<br><em>더 의미 있게.</em></h1>
-      <p class="hero-lead">안녕하세요, 최대현입니다.</p>
-      <p class="hero-description">의료 문서와 영상에서 현장의 문제를 발견하고, 데이터와 AI 모델을 통해 해결 방법을 연구합니다.</p>
-      <div class="hero-actions"><a class="button" href="#work">프로젝트 보기 <span aria-hidden="true">↘</span></a><a class="text-link" href="mailto:dablro12@snu.ac.kr">이메일 보내기 <span aria-hidden="true">↗</span></a></div>
-      <div class="hero-focus"><span>RESEARCH INTERESTS</span><p>Medical Language AI <i>·</i> Medical Imaging <i>·</i> AI Systems</p></div>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="site-title" href="#top">최대현 <span>· Medical AI</span></a>
+      <nav aria-label="주요 메뉴">
+        <a href="#about">소개</a><a href="#research">연구</a><a href="#publications">논문 및 발표</a><a href="#cv">이력</a>
+      </nav>
     </div>
-    <div class="portrait-panel"><div class="portrait-frame"><img src="assets/profile.png" alt="최대현 프로필 사진"></div><div class="portrait-caption"><span><strong>최대현</strong><small>Medical AI Researcher</small></span><span class="portrait-index">01 / ABOUT</span></div></div>
-  </section>
-  <section class="work shell" id="work" aria-labelledby="work-title">
-    <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">연구와 프로젝트</h2></div><p>의료 문서와 영상 데이터를 다루며<br>문제 정의부터 모델 개발과 평가까지 고민했습니다.</p></div>
-    <div class="project-grid">
-      <article class="card card-wide" id="document-matching">
-        <div class="card-visual doc-visual"><img src="assets/document-matching.png" alt="보험 서류명 데이터 증강과 BERT 다중 분류 기반 매칭 모델 도식" loading="lazy"><span class="visual-caption">연구 자료 · 서류명 매칭 모델</span></div>
-        <div class="card-content"><p class="card-meta">01 <span></span> LANGUAGE AI · 2023—2025</p><h3>보험 서류명을<br>병원 서식과 연결하다</h3><p class="card-summary">보험사마다 다른 서류명을 병원 발급 서식과 대조하는 수작업을 줄이기 위한 연구입니다.</p><p class="highlight">대한의료정보학회 우수포스터상</p><details><summary>프로젝트 자세히 보기</summary><dl><div><dt>담당</dt><dd>BERT 기반 서류 매칭 모델과 LLM 안내 서비스 개발</dd></div><div><dt>방법</dt><dd>보험사 서류 데이터를 수집하고 용어를 정제해 병원 표준 서식에 대응하는 분류 모델을 구성했습니다.</dd></div><div><dt>결과</dt><dd>병원 제증명 매칭 시스템 도입을 제안하고 대한의료정보학회에서 우수포스터상을 받았습니다.</dd></div></dl></details><div class="tags"><span>KM-BERT</span><span>LLM</span><span>문서 매칭</span></div></div>
-      </article>
-      <article class="card" id="ocr-agent">
-        <div class="card-visual editorial-visual" aria-hidden="true"><span class="editorial-label">CLINICAL DOCUMENT AI</span><span class="editorial-word">Verify<span>.</span><br>Correct<span>.</span></span><span class="editorial-bottom">DOCUMENT EXTRACTION &nbsp; / &nbsp; 2026</span></div>
-        <div class="card-content"><p class="card-meta">02 <span></span> AGENTIC AI · 2026</p><h3>의료문서 추출 결과를<br>검증하고 필요한 곳만 수정하다</h3><p class="card-summary">스캔 문서의 표를 재추출할 때 정상 결과까지 손상되는 문제에 주목했습니다.</p><p class="highlight">스캔 의료문서 159개 평가</p><details><summary>프로젝트 자세히 보기</summary><dl><div><dt>담당</dt><dd>검증 도구와 자가 보정 에이전트 파이프라인 설계</dd></div><div><dt>방법</dt><dd>추출 결과와 표 스키마를 비교하고 검증 피드백을 바탕으로 오류가 의심되는 부분만 보정하도록 구성했습니다.</dd></div><div><dt>결과</dt><dd>기존 고정 재시도 대비 재시도로 인한 품질 저하를 줄였습니다.</dd></div></dl></details><div class="tags"><span>VLM</span><span>Verification</span><span>Self-Correction</span></div></div>
-      </article>
-      <article class="card" id="hand-tracking">
-        <div class="card-visual tracking-visual" aria-hidden="true"><span class="editorial-label">MEDICAL VISION / 2025</span><span class="tracking-number">01<span>st</span></span><span class="tracking-caption">MICCAI 2025<br>Thompson Challenge</span></div>
-        <div class="card-content"><p class="card-meta">03 <span></span> MEDICAL VISION · 2025</p><h3>가려지고 빠르게 움직이는<br>손을 영상에서 추적하다</h3><p class="card-summary">응급상황 영상에서 손 가림과 부정확한 라벨로 추적 오류가 누적되는 문제를 다뤘습니다.</p><p class="highlight">MICCAI 2025 Thompson Challenge 1위</p><details><summary>프로젝트 자세히 보기</summary><dl><div><dt>담당</dt><dd>1인칭 손 추적 프레임워크의 알고리즘 설계</dd></div><div><dt>방법</dt><dd>MedSAM 검출 모델과 Deep SORT 추적기에 결합할 Box Trimmer를 제안해 검출 오류가 추적 단계로 전파되는 문제를 완화했습니다.</dd></div><div><dt>결과</dt><dd>MICCAI 2025 Thompson Challenge에서 1위를 수상했습니다.</dd></div></dl></details><div class="tags"><span>Medical Vision</span><span>MedSAM</span><span>Deep SORT</span></div></div>
-      </article>
-    </div>
-    <div class="more-heading"><div><p class="eyebrow">MORE RESEARCH</p><h3>더 살펴보기</h3></div><span>02 PROJECTS</span></div>
-    <div class="more-list">
-      <details class="more-item" id="ovarian-ultrasound"><summary><span class="more-num">04</span><span class="more-title"><small>MEDICAL IMAGING · 2024</small><strong>초음파 영상의 마커를 제거하고 영상 영역을 복원한 난소 낭종 분류 연구</strong></span><span class="more-plus" aria-hidden="true"></span></summary><div class="more-body"><p>영상에 표시된 환자 정보와 마커가 난소 낭종 분류에 영향을 줄 수 있다는 문제를 다뤘습니다.</p><dl><div><dt>담당</dt><dd>실무책임자로 데이터 전처리부터 모델 개발까지 수행</dd></div><div><dt>방법</dt><dd>민감정보 영역을 직접 라벨링하고 GAN 기반 인페인팅 모델 OCI-GAN과 데이터 증강 파이프라인을 구축했습니다.</dd></div><div><dt>결과</dt><dd>2024 대한의료정보학회 춘계학술대회 우수논문상을 받았습니다.</dd></div></dl></div></details>
-      <details class="more-item" id="ultrasound"><summary><span class="more-num">05</span><span class="more-title"><small>ULTRASOUND AI · 2025—2026</small><strong>갑상선 초음파 영상과 로봇 데이터 연구</strong></span><span class="more-plus" aria-hidden="true"></span></summary><div class="more-body more-with-image"><div><p>갑상선 초음파 스캔을 위한 영상 인식과 로봇 시스템을 연구했습니다.</p><dl><div><dt>담당</dt><dd>초음파 영상과 로봇 데이터 수집·학습 환경 개발</dd></div><div><dt>방법</dt><dd>원격 조작 장치와 갑상선 모형을 활용한 실험 환경을 구축하고, 초음파 영상과 로봇 데이터를 연결했습니다.</dd></div><div><dt>목표</dt><dd>실제 환경과 시뮬레이션을 함께 활용해 초음파 스캔 모델의 학습 가능성을 탐색했습니다.</dd></div></dl></div><figure><img src="assets/robot-phantom.png" alt="갑상선 모형을 이용한 초음파 연구 환경" loading="lazy"><figcaption>갑상선 모형 기반 실험 환경</figcaption></figure></div></details>
-    </div>
-  </section>
-  <section class="about" id="about" aria-labelledby="about-title"><div class="shell about-grid"><div class="about-intro"><p class="eyebrow">02 / ABOUT</p><h2 id="about-title">의료 현장의 질문에서<br>연구를 시작합니다.</h2><p>서울대학교 의료정보학 협동과정에서 공부하며 서울대학교병원 의료공간컴퓨팅연구실에서 의료 AI를 연구하고 있습니다. 의료 문서의 언어부터 영상 데이터까지 다양한 문제를 모델과 시스템으로 풀어왔습니다.</p><div class="contact-links"><a href="mailto:dablro12@snu.ac.kr">dablro12@snu.ac.kr <span aria-hidden="true">↗</span></a><a href="https://github.com/dablro12">GitHub <span aria-hidden="true">↗</span></a></div></div><div class="about-info"><div><h3>경력</h3><p><strong>서울대학교병원</strong><br>Medical Spatial Computing Lab · AI 연구원</p><p><strong>한국외국어대학교</strong><br>Augmented Intelligence Medical Imaging Lab · 학생 인턴연구원</p></div><div><h3>학력</h3><p><strong>서울대학교</strong><br>의료정보학 협동과정</p><p><strong>한국외국어대학교</strong><br>바이오메디컬공학 학사</p></div></div></div></section>
-</main>
-<footer class="footer shell"><span>© 2026 최대현 · Medical AI</span><a href="#top">맨 위로 ↑</a></footer>
-</body></html>
+  </header>
+
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="연구자 프로필">
+      <img class="profile-photo" src="assets/profile.png" alt="최대현 프로필 사진">
+      <h2>최대현</h2>
+      <p class="profile-role">Medical AI Researcher</p>
+      <p class="profile-bio">의료 문서와 영상 데이터를 위한 인공지능을 연구합니다.</p>
+      <ul class="profile-links">
+        <li><span aria-hidden="true">⌂</span> 서울대학교 의료정보학 협동과정</li>
+        <li><span aria-hidden="true">⌂</span> 서울대학교병원</li>
+        <li><span aria-hidden="true">✉</span> <a href="mailto:dablro12@snu.ac.kr">이메일</a></li>
+        <li><span aria-hidden="true">↗</span> <a href="https://github.com/dablro12">GitHub</a></li>
+        <li><span aria-hidden="true">↗</span> <a href="https://orcid.org/0009-0004-2037-8761">ORCID</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" class="content">
+      <section id="about" aria-labelledby="about-heading">
+        <h1 id="about-heading">소개</h1>
+        <p>안녕하세요. 의료 문서와 영상 데이터를 활용한 인공지능을 연구하는 최대현입니다.</p>
+        <p>서울대학교 의료정보학 협동과정에서 공부하며 서울대학교병원 Medical Imaging &amp; Spatial Computing Laboratory에서 연구하고 있습니다. 의료 현장의 문제를 바탕으로 데이터를 정리하고, 모델을 개발하고 평가하는 과정에 관심이 있습니다.</p>
+        <h2>연구 관심 분야</h2>
+        <ul>
+          <li>의료 문서 인공지능 및 자연어 처리</li>
+          <li>의료 영상 분석 및 컴퓨터 비전</li>
+          <li>의료 AI 시스템의 검증과 활용</li>
+        </ul>
+      </section>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 class="section-title" id="research-heading">연구 및 프로젝트</h2>
+        <p>의료 현장의 문서와 영상에서 출발한 연구를 소개합니다.</p>
+        <article class="research-item" id="coronary-segmentation">
+          <h3>관상동맥 조영영상의 소혈관 분할</h3>
+          <p class="item-meta">의료 영상 · 영상 분할</p>
+          <p>관상동맥 조영영상의 작은 혈관을 분석하기 위한 주석 개선과 데이터 증강 연구에 참여했습니다. <a href="https://doi.org/10.1038/s41598-026-72249-9">관련 논문 보기</a></p>
+        </article>
+        <article class="research-item" id="mri-synthesis">
+          <h3>MRI 합성을 위한 다중 손실 가중치 최적화</h3>
+          <p class="item-meta">의료 영상 · 영상 합성</p>
+          <p>MRI 합성 모델에서 여러 손실 함수의 가중치를 최적화하는 연구를 수행하고 2023년 대한자기공명의과학회에서 제1저자로 발표했습니다.</p>
+        </article>
+        <article class="research-item" id="document-matching">
+          <h3>의료 문서 인공지능</h3>
+          <p class="item-meta">의료 문서 · 자연어 처리</p>
+          <p>의료 문서의 다양한 표현을 이해하고 활용하기 위한 자연어 처리 및 인공지능 연구를 수행했습니다.</p>
+        </article>
+        <article class="research-item" id="hand-tracking">
+          <h3>응급상황 영상에서의 손 추적</h3>
+          <p class="item-meta">의료 영상 · 컴퓨터 비전</p>
+          <p>가림과 빠른 움직임이 나타나는 1인칭 영상에서 손을 추적하는 문제를 다뤘습니다. 검출 오류가 추적에 전파되는 문제를 완화하기 위한 방법을 연구했습니다.</p>
+        </article>
+        <article class="research-item" id="ovarian-ultrasound">
+          <h3>난소 초음파 영상 전처리 및 분류</h3>
+          <p class="item-meta">초음파 영상 · 영상 처리</p>
+          <p>초음파 영상의 마커와 민감정보 영역이 분류에 미치는 영향을 고려해 전처리를 연구했습니다. 민감정보 영역을 라벨링하고 GAN 기반 영상 복원 모델을 개발했습니다.</p>
+        </article>
+        <article class="research-item" id="thyroid-ultrasound">
+          <h3>갑상선 초음파 영상 연구</h3>
+          <p class="item-meta">초음파 영상 · 의료 AI 시스템</p>
+          <p>갑상선 초음파 영상을 활용한 의료 인공지능 연구를 수행하고 있습니다.</p>
+        </article>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 class="section-title" id="publications-heading">논문 및 발표</h2>
+        <h3>논문</h3>
+        <p>Kim DH, Moon S, <strong>Choe D</strong>, et al. “Refined annotations and specialized augmentation for minor epicardial arteries in coronary angiography.” <em>Scientific Reports</em> (2026). <a href="https://doi.org/10.1038/s41598-026-72249-9">DOI: 10.1038/s41598-026-72249-9</a></p>
+        <h3>학회 발표 및 수상</h3>
+        <ul class="plain-list">
+          <li><strong>Trauma THOMPSON Challenge 2025 · Task 2: Emergency Procedure Hand Tracking 1위</strong><br><span class="item-meta">응급상황 영상의 손 추적 연구 · <a href="https://medisc.org/bbs/board.php?bo_table=notice&amp;wr_id=68">연구실 수상 안내</a></span></li>
+          <li><strong>2026 한국CDE학회 학술대회</strong><br><span class="item-meta">제1저자 포스터 및 구연 발표</span></li>
+          <li><strong>2025 대한의료정보학회 우수포스터상</strong><br><span class="item-meta">제1저자 · 의료 문서 매칭 연구</span></li>
+          <li><strong>2024 대한의료정보학회 춘계학술대회 우수논문상</strong><br><span class="item-meta">제1저자 · 난소 초음파 영상 분석 연구</span></li>
+          <li><strong>2024 보건복지부 의료인공지능 아이디어 경진대회</strong><br><span class="item-meta">한국보건산업진흥원장상</span></li>
+          <li><strong>2023 대한자기공명의과학회</strong><br><span class="item-meta">제1저자 구연 및 포스터 발표 · MRI 합성 연구</span></li>
+        </ul>
+      </section>
+
+      <section id="cv" aria-labelledby="cv-heading">
+        <h2 class="section-title" id="cv-heading">이력</h2>
+        <h3>학력</h3>
+        <ul><li>서울대학교 · 의료정보학 협동과정, 의학석사 (2025.03–2027.02 졸업 예정)</li><li>한국외국어대학교 · 바이오메디컬공학, 공학사 (2019.03–2025.02)</li></ul>
+        <h3>연구 경력</h3>
+        <ul><li>서울대학교병원 · SNUH Medical Imaging &amp; Spatial Computing Laboratory, AI 연구원 (2023.12–현재)</li><li>한국외국어대학교 · 의료영상 연구실, 학부연구생 (2022.12–2023.12)</li></ul>
+      </section>
+    </main>
+  </div>
+  <footer class="footer"><div>© 2026 최대현 <span>·</span> Medical AI <a href="#top">맨 위로 ↑</a></div></footer>
+</body>
+</html>
